@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-11-30T10:58:01Z",
+  "ran_at": "2026-11-30T23:58:29Z",
   "source": "api",
   "watches": [
     {
@@ -7,49 +7,39 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 140.6,
-      "quotes_found": 20,
-      "errors": [
-        "Google Flights injoignable pour BRU→NRT 2027-07-30: Extra data: line 1 column 235 (char 234)",
-        "Google Flights injoignable pour BRU→NRT 2027-07-28: Extra data: line 1 column 235 (char 234)",
-        "Google Flights injoignable pour BRU→NRT 2027-07-29: Extra data: line 1 column 235 (char 234)",
-        "Google Flights injoignable pour BRU→HND 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-        "Google Flights injoignable pour BRU→HND 2027-07-29: Extra data: line 1 column 235 (char 234)"
-      ],
-      "combinations": 3,
+      "elapsed_s": 24.9,
+      "quotes_found": 289,
+      "errors": [],
+      "combinations": 43,
       "status": "ok",
-      "best_price": 1284.0,
-      "best_route": "FRA→NRT",
-      "best_depart": "2027-07-30",
-      "best_return": "2027-08-21",
+      "best_price": 1046.0,
+      "best_route": "BRU→HND",
+      "best_depart": "2027-07-28",
+      "best_return": "2027-08-19",
       "provider": "google_flights",
       "airlines": [
-        "LOT"
+        "British Airways"
       ],
-      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMzAoAmoFEgNGUkFyBRIDTlJUGhwSCjIwMjctMDgtMjEoAmoFEgNOUlRyBRIDRlJBQgEBSAGYAQE=&hl=fr&curr=EUR",
+      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMjgoAmoFEgNCUlVyBRIDSE5EGhwSCjIwMjctMDgtMTkoAmoFEgNITkRyBRIDQlJVQgEBSAGYAQE=&hl=fr&curr=EUR",
       "reason": "au-dessus du seuil",
       "alerted": false,
       "stats": {
-        "count": 83,
+        "count": 84,
         "min": 1037.0,
         "max": 1284.0,
         "median": 1071.0,
-        "avg": 1068.58,
-        "last": 1284.0
+        "avg": 1068.31,
+        "last": 1046.0
       }
     }
   ],
   "alerts_sent": 0,
-  "errors": [
-    "Google Flights injoignable pour BRU→NRT 2027-07-30: Extra data: line 1 column 235 (char 234)",
-    "Google Flights injoignable pour BRU→NRT 2027-07-28: Extra data: line 1 column 235 (char 234)",
-    "Google Flights injoignable pour BRU→NRT 2027-07-29: Extra data: line 1 column 235 (char 234)"
-  ],
+  "errors": [],
   "providers": {
     "google_flights": {
       "attempts": 48,
-      "failures": 45,
-      "sample": "Google Flights injoignable pour BRU→NRT 2027-07-30: Extra data: line 1 column 235 (char 234)"
+      "failures": 0,
+      "sample": ""
     }
   },
   "provider_alerts": []
