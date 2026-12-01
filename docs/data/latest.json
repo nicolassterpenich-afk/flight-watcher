@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-11-30T23:58:29Z",
+  "ran_at": "2026-12-01T14:49:28Z",
   "source": "api",
   "watches": [
     {
@@ -7,29 +7,29 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 24.9,
-      "quotes_found": 289,
+      "elapsed_s": 25.7,
+      "quotes_found": 296,
       "errors": [],
       "combinations": 43,
       "status": "ok",
-      "best_price": 1046.0,
-      "best_route": "BRU→HND",
+      "best_price": 1041.0,
+      "best_route": "FRA→NRT",
       "best_depart": "2027-07-28",
       "best_return": "2027-08-19",
       "provider": "google_flights",
       "airlines": [
-        "British Airways"
+        "Etihad"
       ],
-      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMjgoAmoFEgNCUlVyBRIDSE5EGhwSCjIwMjctMDgtMTkoAmoFEgNITkRyBRIDQlJVQgEBSAGYAQE=&hl=fr&curr=EUR",
+      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMjgoAmoFEgNGUkFyBRIDTlJUGhwSCjIwMjctMDgtMTkoAmoFEgNOUlRyBRIDRlJBQgEBSAGYAQE=&hl=fr&curr=EUR",
       "reason": "au-dessus du seuil",
       "alerted": false,
       "stats": {
-        "count": 84,
+        "count": 85,
         "min": 1037.0,
         "max": 1284.0,
         "median": 1071.0,
-        "avg": 1068.31,
-        "last": 1046.0
+        "avg": 1067.99,
+        "last": 1041.0
       }
     }
   ],
