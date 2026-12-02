@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-01T14:49:28Z",
+  "ran_at": "2026-12-02T12:50:31Z",
   "source": "api",
   "watches": [
     {
@@ -7,12 +7,12 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 25.7,
-      "quotes_found": 296,
+      "elapsed_s": 31.6,
+      "quotes_found": 289,
       "errors": [],
       "combinations": 43,
       "status": "ok",
-      "best_price": 1041.0,
+      "best_price": 1042.0,
       "best_route": "FRA→NRT",
       "best_depart": "2027-07-28",
       "best_return": "2027-08-19",
@@ -24,12 +24,12 @@
       "reason": "au-dessus du seuil",
       "alerted": false,
       "stats": {
-        "count": 85,
+        "count": 86,
         "min": 1037.0,
         "max": 1284.0,
         "median": 1071.0,
-        "avg": 1067.99,
-        "last": 1041.0
+        "avg": 1067.69,
+        "last": 1042.0
       }
     }
   ],
