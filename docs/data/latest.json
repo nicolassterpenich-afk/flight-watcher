@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-04T08:50:52Z",
+  "ran_at": "2026-12-04T17:40:58Z",
   "source": "api",
   "watches": [
     {
@@ -7,49 +7,39 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 131.5,
-      "quotes_found": 51,
-      "errors": [
-        "Google Flights injoignable pour BRU→NRT 2027-07-29: Extra data: line 1 column 234 (char 233)",
-        "Google Flights injoignable pour BRU→NRT 2027-07-30: Extra data: line 1 column 234 (char 233)",
-        "Google Flights injoignable pour BRU→NRT 2027-07-28: Extra data: line 1 column 236 (char 235)",
-        "Google Flights injoignable pour BRU→HND 2027-07-29: Extra data: line 1 column 236 (char 235)",
-        "Google Flights injoignable pour BRU→HND 2027-07-28: Extra data: line 1 column 235 (char 234)"
-      ],
-      "combinations": 7,
+      "elapsed_s": 21.8,
+      "quotes_found": 293,
+      "errors": [],
+      "combinations": 43,
       "status": "ok",
-      "best_price": 1204.0,
-      "best_route": "FRA→KIX",
+      "best_price": 1044.0,
+      "best_route": "FRA→NRT",
       "best_depart": "2027-07-28",
       "best_return": "2027-08-19",
       "provider": "google_flights",
       "airlines": [
-        "Cathay Pacific"
+        "Etihad"
       ],
-      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMjgoAmoFEgNGUkFyBRIDS0lYGhwSCjIwMjctMDgtMTkoAmoFEgNLSVhyBRIDRlJBQgEBSAGYAQE=&hl=fr&curr=EUR",
+      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMjgoAmoFEgNGUkFyBRIDTlJUGhwSCjIwMjctMDgtMTkoAmoFEgNOUlRyBRIDRlJBQgEBSAGYAQE=&hl=fr&curr=EUR",
       "reason": "au-dessus du seuil",
       "alerted": false,
       "stats": {
-        "count": 88,
+        "count": 89,
         "min": 1037.0,
         "max": 1284.0,
         "median": 1071.0,
-        "avg": 1068.95,
-        "last": 1204.0
+        "avg": 1068.67,
+        "last": 1044.0
       }
     }
   ],
   "alerts_sent": 0,
-  "errors": [
-    "Google Flights injoignable pour BRU→NRT 2027-07-29: Extra data: line 1 column 234 (char 233)",
-    "Google Flights injoignable pour BRU→NRT 2027-07-30: Extra data: line 1 column 234 (char 233)",
-    "Google Flights injoignable pour BRU→NRT 2027-07-28: Extra data: line 1 column 236 (char 235)"
-  ],
+  "errors": [],
   "providers": {
     "google_flights": {
       "attempts": 48,
-      "failures": 38,
-      "sample": "Google Flights injoignable pour BRU→NRT 2027-07-29: Extra data: line 1 column 234 (char 233)"
+      "failures": 0,
+      "sample": ""
     }
   },
   "provider_alerts": []
