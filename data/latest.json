@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-05T00:34:49Z",
+  "ran_at": "2026-12-05T08:44:29Z",
   "source": "api",
   "watches": [
     {
@@ -7,18 +7,15 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 53.7,
-      "quotes_found": 252,
+      "elapsed_s": 41.6,
+      "quotes_found": 268,
       "errors": [
-        "Google Flights injoignable pour AMS→KIX 2027-07-28: Extra data: line 1 column 234 (char 233)",
-        "Google Flights injoignable pour AMS→KIX 2027-07-29: Extra data: line 1 column 234 (char 233)",
-        "Google Flights injoignable pour AMS→KIX 2027-07-30: Extra data: line 1 column 235 (char 234)",
-        "Google Flights injoignable pour AMS→ITM 2027-07-28: Extra data: line 1 column 232 (char 231)",
-        "Google Flights injoignable pour AMS→ITM 2027-07-30: Extra data: line 1 column 235 (char 234)"
+        "Google Flights injoignable pour CDG→ITM 2027-07-29: Extra data: line 1 column 234 (char 233)",
+        "Google Flights injoignable pour AMS→KIX 2027-07-28: Extra data: line 1 column 235 (char 234)"
       ],
-      "combinations": 37,
+      "combinations": 41,
       "status": "ok",
-      "best_price": 1044.0,
+      "best_price": 1045.0,
       "best_route": "FRA→NRT",
       "best_depart": "2027-07-28",
       "best_return": "2027-08-19",
@@ -30,26 +27,25 @@
       "reason": "au-dessus du seuil",
       "alerted": false,
       "stats": {
-        "count": 90,
+        "count": 91,
         "min": 1037.0,
         "max": 1284.0,
-        "median": 1066.5,
-        "avg": 1068.4,
-        "last": 1044.0
+        "median": 1062.0,
+        "avg": 1068.14,
+        "last": 1045.0
       }
     }
   ],
   "alerts_sent": 0,
   "errors": [
-    "Google Flights injoignable pour AMS→KIX 2027-07-28: Extra data: line 1 column 234 (char 233)",
-    "Google Flights injoignable pour AMS→KIX 2027-07-29: Extra data: line 1 column 234 (char 233)",
-    "Google Flights injoignable pour AMS→KIX 2027-07-30: Extra data: line 1 column 235 (char 234)"
+    "Google Flights injoignable pour CDG→ITM 2027-07-29: Extra data: line 1 column 234 (char 233)",
+    "Google Flights injoignable pour AMS→KIX 2027-07-28: Extra data: line 1 column 235 (char 234)"
   ],
   "providers": {
     "google_flights": {
       "attempts": 48,
-      "failures": 6,
-      "sample": "Google Flights injoignable pour AMS→KIX 2027-07-28: Extra data: line 1 column 234 (char 233)"
+      "failures": 2,
+      "sample": "Google Flights injoignable pour CDG→ITM 2027-07-29: Extra data: line 1 column 234 (char 233)"
     }
   },
   "provider_alerts": []
