@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-08T03:57:35Z",
+  "ran_at": "2026-12-08T15:14:44Z",
   "source": "api",
   "watches": [
     {
@@ -7,39 +7,45 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 29.3,
+      "elapsed_s": 50.4,
       "quotes_found": 286,
-      "errors": [],
-      "combinations": 43,
+      "errors": [
+        "Google Flights injoignable pour BRU→ITM 2027-07-29: Extra data: line 1 column 235 (char 234)",
+        "Google Flights injoignable pour CDG→KIX 2027-07-29: Extra data: line 1 column 235 (char 234)"
+      ],
+      "combinations": 42,
       "status": "ok",
-      "best_price": 1045.0,
+      "best_price": 1144.0,
       "best_route": "FRA→NRT",
       "best_depart": "2027-07-28",
       "best_return": "2027-08-19",
       "provider": "google_flights",
       "airlines": [
-        "Etihad"
+        "Austrian"
       ],
       "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMjgoAmoFEgNGUkFyBRIDTlJUGhwSCjIwMjctMDgtMTkoAmoFEgNOUlRyBRIDRlJBQgEBSAGYAQE=&hl=fr&curr=EUR",
       "reason": "au-dessus du seuil",
       "alerted": false,
       "stats": {
-        "count": 91,
+        "count": 90,
         "min": 1037.0,
         "max": 1284.0,
-        "median": 1046.0,
-        "avg": 1067.67,
-        "last": 1045.0
+        "median": 1045.5,
+        "avg": 1068.22,
+        "last": 1144.0
       }
     }
   ],
   "alerts_sent": 0,
-  "errors": [],
+  "errors": [
+    "Google Flights injoignable pour BRU→ITM 2027-07-29: Extra data: line 1 column 235 (char 234)",
+    "Google Flights injoignable pour CDG→KIX 2027-07-29: Extra data: line 1 column 235 (char 234)"
+  ],
   "providers": {
     "google_flights": {
       "attempts": 48,
-      "failures": 0,
-      "sample": ""
+      "failures": 2,
+      "sample": "Google Flights injoignable pour BRU→ITM 2027-07-29: Extra data: line 1 column 235 (char 234)"
     }
   },
   "provider_alerts": []
