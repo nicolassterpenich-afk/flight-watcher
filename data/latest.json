@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-09T01:22:51Z",
+  "ran_at": "2026-12-09T13:11:57Z",
   "source": "api",
   "watches": [
     {
@@ -7,49 +7,49 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 74.8,
-      "quotes_found": 159,
+      "elapsed_s": 112.8,
+      "quotes_found": 105,
       "errors": [
-        "Google Flights injoignable pour BRU→HND 2027-07-29: Extra data: line 1 column 235 (char 234)",
-        "Google Flights injoignable pour CDG→KIX 2027-07-29: Extra data: line 1 column 235 (char 234)",
-        "Google Flights injoignable pour AMS→NRT 2027-07-29: Extra data: line 1 column 235 (char 234)",
-        "Google Flights injoignable pour AMS→KIX 2027-07-29: Extra data: line 1 column 235 (char 234)",
-        "Google Flights injoignable pour AMS→KIX 2027-07-28: Extra data: line 1 column 235 (char 234)"
+        "Google Flights injoignable pour BRU→NRT 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
+        "Google Flights injoignable pour BRU→HND 2027-07-28: Extra data: line 1 column 235 (char 234)",
+        "Google Flights injoignable pour BRU→NRT 2027-07-30: Extra data: line 1 column 234 (char 233)",
+        "Google Flights injoignable pour BRU→ITM 2027-07-29: Extra data: line 1 column 235 (char 234)",
+        "Google Flights injoignable pour CDG→NRT 2027-07-28: Extra data: line 1 column 235 (char 234)"
       ],
-      "combinations": 23,
+      "combinations": 17,
       "status": "ok",
-      "best_price": 1228.0,
-      "best_route": "AMS→HND",
-      "best_depart": "2027-07-28",
-      "best_return": "2027-08-19",
+      "best_price": 1191.0,
+      "best_route": "FRA→NRT",
+      "best_depart": "2027-07-29",
+      "best_return": "2027-08-20",
       "provider": "google_flights",
       "airlines": [
-        "British Airways"
+        "Turkish Airlines"
       ],
-      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMjgoAmoFEgNBTVNyBRIDSE5EGhwSCjIwMjctMDgtMTkoAmoFEgNITkRyBRIDQU1TQgEBSAGYAQE=&hl=fr&curr=EUR",
+      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMjkoAmoFEgNGUkFyBRIDTlJUGhwSCjIwMjctMDgtMjAoAmoFEgNOUlRyBRIDRlJBQgEBSAGYAQE=&hl=fr&curr=EUR",
       "reason": "au-dessus du seuil",
       "alerted": false,
       "stats": {
-        "count": 89,
+        "count": 88,
         "min": 1037.0,
         "max": 1284.0,
         "median": 1045.0,
-        "avg": 1069.73,
-        "last": 1228.0
+        "avg": 1070.85,
+        "last": 1191.0
       }
     }
   ],
   "alerts_sent": 0,
   "errors": [
-    "Google Flights injoignable pour BRU→HND 2027-07-29: Extra data: line 1 column 235 (char 234)",
-    "Google Flights injoignable pour CDG→KIX 2027-07-29: Extra data: line 1 column 235 (char 234)",
-    "Google Flights injoignable pour AMS→NRT 2027-07-29: Extra data: line 1 column 235 (char 234)"
+    "Google Flights injoignable pour BRU→NRT 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
+    "Google Flights injoignable pour BRU→HND 2027-07-28: Extra data: line 1 column 235 (char 234)",
+    "Google Flights injoignable pour BRU→NRT 2027-07-30: Extra data: line 1 column 234 (char 233)"
   ],
   "providers": {
     "google_flights": {
       "attempts": 48,
-      "failures": 20,
-      "sample": "Google Flights injoignable pour BRU→HND 2027-07-29: Extra data: line 1 column 235 (char 234)"
+      "failures": 27,
+      "sample": "Google Flights injoignable pour BRU→NRT 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
     }
   },
   "provider_alerts": []
