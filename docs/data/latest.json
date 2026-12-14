@@ -1,56 +1,9 @@
 {
-  "ran_at": "2026-12-14T13:24:42Z",
+  "ran_at": "2026-12-14T16:34:59Z",
   "source": "api",
-  "watches": [
-    {
-      "id": "vacances-sterp-2027",
-      "label": "Vacances Sterp 2027",
-      "threshold": 900.0,
-      "currency": "EUR",
-      "elapsed_s": 79.4,
-      "quotes_found": 235,
-      "errors": [
-        "Google Flights injoignable pour BRU→NRT 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-        "Google Flights injoignable pour BRU→ITM 2027-07-28: Extra data: line 1 column 236 (char 235)",
-        "Google Flights injoignable pour CDG→NRT 2027-07-28: Extra data: line 1 column 236 (char 235)",
-        "Google Flights injoignable pour CDG→HND 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-        "Google Flights injoignable pour CDG→KIX 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
-      ],
-      "combinations": 34,
-      "status": "ok",
-      "best_price": 1143.0,
-      "best_route": "FRA→NRT",
-      "best_depart": "2027-07-28",
-      "best_return": "2027-08-19",
-      "provider": "google_flights",
-      "airlines": [
-        "Austrian"
-      ],
-      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMjgoAmoFEgNGUkFyBRIDTlJUGhwSCjIwMjctMDgtMTkoAmoFEgNOUlRyBRIDRlJBQgEBSAGYAQE=&hl=fr&curr=EUR",
-      "reason": "au-dessus du seuil",
-      "alerted": false,
-      "stats": {
-        "count": 79,
-        "min": 1041.0,
-        "max": 1284.0,
-        "median": 1046.0,
-        "avg": 1073.2,
-        "last": 1143.0
-      }
-    }
-  ],
+  "watches": [],
   "alerts_sent": 0,
-  "errors": [
-    "Google Flights injoignable pour BRU→NRT 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-    "Google Flights injoignable pour BRU→ITM 2027-07-28: Extra data: line 1 column 236 (char 235)",
-    "Google Flights injoignable pour CDG→NRT 2027-07-28: Extra data: line 1 column 236 (char 235)"
-  ],
-  "providers": {
-    "google_flights": {
-      "attempts": 48,
-      "failures": 10,
-      "sample": "Google Flights injoignable pour BRU→NRT 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
-    }
-  },
+  "errors": [],
+  "providers": {},
   "provider_alerts": []
 }
