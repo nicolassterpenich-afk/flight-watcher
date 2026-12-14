@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-14T20:15:44Z",
+  "ran_at": "2026-12-14T20:45:45Z",
   "source": "api",
   "watches": [
     {
@@ -7,10 +7,12 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 34.5,
-      "quotes_found": 293,
-      "errors": [],
-      "combinations": 43,
+      "elapsed_s": 44.4,
+      "quotes_found": 285,
+      "errors": [
+        "Google Flights injoignable pour BRU→NRT 2027-07-29: Extra data: line 1 column 236 (char 235)"
+      ],
+      "combinations": 42,
       "status": "ok",
       "best_price": 1062.0,
       "best_route": "FRA→NRT",
@@ -24,22 +26,24 @@
       "reason": "au-dessus du seuil",
       "alerted": false,
       "stats": {
-        "count": 85,
+        "count": 86,
         "min": 1041.0,
         "max": 1284.0,
-        "median": 1046.0,
-        "avg": 1074.72,
+        "median": 1054.0,
+        "avg": 1074.57,
         "last": 1062.0
       }
     }
   ],
   "alerts_sent": 0,
-  "errors": [],
+  "errors": [
+    "Google Flights injoignable pour BRU→NRT 2027-07-29: Extra data: line 1 column 236 (char 235)"
+  ],
   "providers": {
     "google_flights": {
       "attempts": 48,
-      "failures": 0,
-      "sample": ""
+      "failures": 1,
+      "sample": "Google Flights injoignable pour BRU→NRT 2027-07-29: Extra data: line 1 column 236 (char 235)"
     }
   },
   "provider_alerts": []
