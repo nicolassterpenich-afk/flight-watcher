@@ -1,9 +1,55 @@
 {
-  "ran_at": "2026-12-14T16:34:59Z",
+  "ran_at": "2026-12-14T16:35:28Z",
   "source": "api",
-  "watches": [],
+  "watches": [
+    {
+      "id": "vacances-sterp-2027",
+      "label": "Vacances Sterp 2027",
+      "threshold": 900.0,
+      "currency": "EUR",
+      "elapsed_s": 59.6,
+      "quotes_found": 272,
+      "errors": [
+        "Google Flights injoignable pour CDG→ITM 2027-07-29: Extra data: line 1 column 236 (char 235)",
+        "Google Flights injoignable pour AMS→KIX 2027-07-28: Extra data: line 1 column 236 (char 235)",
+        "Google Flights injoignable pour FRA→NRT 2027-07-30: Extra data: line 1 column 236 (char 235)"
+      ],
+      "combinations": 40,
+      "status": "ok",
+      "best_price": 1107.0,
+      "best_route": "FRA→HND",
+      "best_depart": "2027-07-28",
+      "best_return": "2027-08-19",
+      "provider": "google_flights",
+      "airlines": [
+        "Lufthansa",
+        "ITA"
+      ],
+      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMjgoAmoFEgNGUkFyBRIDSE5EGhwSCjIwMjctMDgtMTkoAmoFEgNITkRyBRIDRlJBQgEBSAGYAQE=&hl=fr&curr=EUR",
+      "reason": "au-dessus du seuil",
+      "alerted": false,
+      "stats": {
+        "count": 79,
+        "min": 1041.0,
+        "max": 1284.0,
+        "median": 1046.0,
+        "avg": 1073.14,
+        "last": 1107.0
+      }
+    }
+  ],
   "alerts_sent": 0,
-  "errors": [],
-  "providers": {},
+  "errors": [
+    "Google Flights injoignable pour CDG→ITM 2027-07-29: Extra data: line 1 column 236 (char 235)",
+    "Google Flights injoignable pour AMS→KIX 2027-07-28: Extra data: line 1 column 236 (char 235)",
+    "Google Flights injoignable pour FRA→NRT 2027-07-30: Extra data: line 1 column 236 (char 235)"
+  ],
+  "providers": {
+    "google_flights": {
+      "attempts": 48,
+      "failures": 3,
+      "sample": "Google Flights injoignable pour CDG→ITM 2027-07-29: Extra data: line 1 column 236 (char 235)"
+    }
+  },
   "provider_alerts": []
 }
