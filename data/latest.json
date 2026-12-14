@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-14T21:45:43Z",
+  "ran_at": "2026-12-14T22:15:45Z",
   "source": "api",
   "watches": [
     {
@@ -7,12 +7,10 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 32.1,
-      "quotes_found": 287,
-      "errors": [
-        "Google Flights injoignable pour CDG→ITM 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
-      ],
-      "combinations": 42,
+      "elapsed_s": 30.9,
+      "quotes_found": 293,
+      "errors": [],
+      "combinations": 43,
       "status": "ok",
       "best_price": 1062.0,
       "best_route": "FRA→NRT",
@@ -26,24 +24,22 @@
       "reason": "au-dessus du seuil",
       "alerted": false,
       "stats": {
-        "count": 88,
+        "count": 89,
         "min": 1041.0,
         "max": 1284.0,
         "median": 1062.0,
-        "avg": 1074.28,
+        "avg": 1074.15,
         "last": 1062.0
       }
     }
   ],
   "alerts_sent": 0,
-  "errors": [
-    "Google Flights injoignable pour CDG→ITM 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
-  ],
+  "errors": [],
   "providers": {
     "google_flights": {
       "attempts": 48,
-      "failures": 1,
-      "sample": "Google Flights injoignable pour CDG→ITM 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+      "failures": 0,
+      "sample": ""
     }
   },
   "provider_alerts": []
