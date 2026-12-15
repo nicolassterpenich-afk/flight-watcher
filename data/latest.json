@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-15T09:15:45Z",
+  "ran_at": "2026-12-15T09:45:43Z",
   "source": "api",
   "watches": [
     {
@@ -7,12 +7,15 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 40.1,
-      "quotes_found": 281,
+      "elapsed_s": 59.9,
+      "quotes_found": 269,
       "errors": [
-        "Google Flights injoignable pour AMS→KIX 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+        "Google Flights injoignable pour BRU→KIX 2027-07-28: Extra data: line 1 column 235 (char 234)",
+        "Google Flights injoignable pour FRA→NRT 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
+        "Google Flights injoignable pour FRA→HND 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
+        "Google Flights injoignable pour FRA→ITM 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
       ],
-      "combinations": 42,
+      "combinations": 40,
       "status": "ok",
       "best_price": 1047.0,
       "best_route": "FRA→NRT",
@@ -30,20 +33,22 @@
         "min": 1041.0,
         "max": 1284.0,
         "median": 1062.0,
-        "avg": 1076.92,
+        "avg": 1076.97,
         "last": 1047.0
       }
     }
   ],
   "alerts_sent": 0,
   "errors": [
-    "Google Flights injoignable pour AMS→KIX 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+    "Google Flights injoignable pour BRU→KIX 2027-07-28: Extra data: line 1 column 235 (char 234)",
+    "Google Flights injoignable pour FRA→NRT 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
+    "Google Flights injoignable pour FRA→HND 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
   ],
   "providers": {
     "google_flights": {
       "attempts": 48,
-      "failures": 1,
-      "sample": "Google Flights injoignable pour AMS→KIX 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+      "failures": 4,
+      "sample": "Google Flights injoignable pour BRU→KIX 2027-07-28: Extra data: line 1 column 235 (char 234)"
     }
   },
   "provider_alerts": []
