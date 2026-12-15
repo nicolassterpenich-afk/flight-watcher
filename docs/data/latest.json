@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-15T10:55:55Z",
+  "ran_at": "2026-12-15T11:45:45Z",
   "source": "api",
   "watches": [
     {
@@ -7,16 +7,10 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 59.7,
-      "quotes_found": 259,
-      "errors": [
-        "Google Flights injoignable pour BRU→HND 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-        "Google Flights injoignable pour BRU→KIX 2027-07-30: Extra data: line 1 column 235 (char 234)",
-        "Google Flights injoignable pour BRU→ITM 2027-07-30: Extra data: line 1 column 235 (char 234)",
-        "Google Flights injoignable pour CDG→NRT 2027-07-30: Extra data: line 1 column 236 (char 235)",
-        "Google Flights injoignable pour CDG→HND 2027-07-28: Extra data: line 1 column 235 (char 234)"
-      ],
-      "combinations": 38,
+      "elapsed_s": 34.1,
+      "quotes_found": 290,
+      "errors": [],
+      "combinations": 43,
       "status": "ok",
       "best_price": 1047.0,
       "best_route": "FRA→NRT",
@@ -30,11 +24,11 @@
       "reason": "au-dessus du seuil",
       "alerted": false,
       "stats": {
-        "count": 112,
+        "count": 113,
         "min": 1041.0,
         "max": 1284.0,
         "median": 1062.0,
-        "avg": 1076.17,
+        "avg": 1075.91,
         "last": 1047.0
       }
     },
@@ -43,12 +37,9 @@
       "label": "MADAGASCAR",
       "threshold": 1200.0,
       "currency": "EUR",
-      "elapsed_s": 22.6,
+      "elapsed_s": 12.6,
       "quotes_found": 15,
-      "errors": [
-        "Google Flights injoignable pour AMS→TNR 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-        "Google Flights injoignable pour DUS→TNR 2027-07-30: Extra data: line 1 column 236 (char 235)"
-      ],
+      "errors": [],
       "combinations": 3,
       "status": "ok",
       "best_price": 1464.0,
@@ -63,28 +54,22 @@
       "reason": "au-dessus du seuil",
       "alerted": false,
       "stats": {
-        "count": 2,
+        "count": 3,
         "min": 1464.0,
         "max": 1606.0,
-        "median": 1535.0,
-        "avg": 1535.0,
+        "median": 1464.0,
+        "avg": 1511.33,
         "last": 1464.0
       }
     }
   ],
   "alerts_sent": 0,
-  "errors": [
-    "Google Flights injoignable pour BRU→HND 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-    "Google Flights injoignable pour BRU→KIX 2027-07-30: Extra data: line 1 column 235 (char 234)",
-    "Google Flights injoignable pour BRU→ITM 2027-07-30: Extra data: line 1 column 235 (char 234)",
-    "Google Flights injoignable pour AMS→TNR 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-    "Google Flights injoignable pour DUS→TNR 2027-07-30: Extra data: line 1 column 236 (char 235)"
-  ],
+  "errors": [],
   "providers": {
     "google_flights": {
       "attempts": 66,
-      "failures": 9,
-      "sample": "Google Flights injoignable pour BRU→HND 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+      "failures": 0,
+      "sample": ""
     }
   },
   "provider_alerts": []
