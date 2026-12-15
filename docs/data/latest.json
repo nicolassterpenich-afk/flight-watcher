@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-15T14:15:44Z",
+  "ran_at": "2026-12-15T14:45:42Z",
   "source": "api",
   "watches": [
     {
@@ -7,7 +7,7 @@
       "label": "toronto 2027",
       "threshold": 700.0,
       "currency": "EUR",
-      "elapsed_s": 5.4,
+      "elapsed_s": 4.4,
       "quotes_found": 21,
       "errors": [],
       "combinations": 3,
@@ -24,7 +24,7 @@
       "reason": "seuil déjà notifié (cooldown)",
       "alerted": false,
       "stats": {
-        "count": 2,
+        "count": 3,
         "min": 443.0,
         "max": 443.0,
         "median": 443.0,
@@ -37,16 +37,16 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 63.6,
-      "quotes_found": 254,
+      "elapsed_s": 67.8,
+      "quotes_found": 234,
       "errors": [
-        "Google Flights injoignable pour BRU→NRT 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-        "Google Flights injoignable pour BRU→KIX 2027-07-30: Extra data: line 1 column 236 (char 235)",
-        "Google Flights injoignable pour CDG→HND 2027-07-30: Extra data: line 1 column 235 (char 234)",
-        "Google Flights injoignable pour AMS→HND 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-        "Google Flights injoignable pour AMS→KIX 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+        "Google Flights injoignable pour BRU→NRT 2027-07-30: Extra data: line 1 column 236 (char 235)",
+        "Google Flights injoignable pour BRU→ITM 2027-07-28: Extra data: line 1 column 236 (char 235)",
+        "Google Flights injoignable pour CDG→NRT 2027-07-29: Extra data: line 1 column 236 (char 235)",
+        "Google Flights injoignable pour CDG→HND 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
+        "Google Flights injoignable pour CDG→KIX 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
       ],
-      "combinations": 38,
+      "combinations": 35,
       "status": "ok",
       "best_price": 1047.0,
       "best_route": "FRA→NRT",
@@ -60,11 +60,11 @@
       "reason": "au-dessus du seuil",
       "alerted": false,
       "stats": {
-        "count": 118,
+        "count": 119,
         "min": 1041.0,
         "max": 1284.0,
         "median": 1062.0,
-        "avg": 1074.69,
+        "avg": 1074.45,
         "last": 1047.0
       }
     },
@@ -73,13 +73,15 @@
       "label": "MADAGASCAR",
       "threshold": 1200.0,
       "currency": "EUR",
-      "elapsed_s": 23.2,
-      "quotes_found": 15,
+      "elapsed_s": 25.4,
+      "quotes_found": 10,
       "errors": [
-        "Google Flights injoignable pour BRU→TNR 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-        "Google Flights injoignable pour AMS→TNR 2027-07-29: Extra data: line 1 column 234 (char 233)"
+        "Google Flights injoignable pour CDG→TNR 2027-07-30: Extra data: line 1 column 234 (char 233)",
+        "Google Flights injoignable pour FRA→TNR 2027-07-30: Extra data: line 1 column 234 (char 233)",
+        "Google Flights injoignable pour AMS→TNR 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
+        "Google Flights injoignable pour LUX→TNR 2027-07-28: Extra data: line 1 column 236 (char 235)"
       ],
-      "combinations": 3,
+      "combinations": 2,
       "status": "ok",
       "best_price": 1464.0,
       "best_route": "CDG→TNR",
@@ -93,28 +95,29 @@
       "reason": "au-dessus du seuil",
       "alerted": false,
       "stats": {
-        "count": 8,
+        "count": 9,
         "min": 1464.0,
         "max": 1606.0,
         "median": 1464.0,
-        "avg": 1481.75,
+        "avg": 1479.78,
         "last": 1464.0
       }
     }
   ],
   "alerts_sent": 0,
   "errors": [
-    "Google Flights injoignable pour BRU→NRT 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-    "Google Flights injoignable pour BRU→KIX 2027-07-30: Extra data: line 1 column 236 (char 235)",
-    "Google Flights injoignable pour CDG→HND 2027-07-30: Extra data: line 1 column 235 (char 234)",
-    "Google Flights injoignable pour BRU→TNR 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-    "Google Flights injoignable pour AMS→TNR 2027-07-29: Extra data: line 1 column 234 (char 233)"
+    "Google Flights injoignable pour BRU→NRT 2027-07-30: Extra data: line 1 column 236 (char 235)",
+    "Google Flights injoignable pour BRU→ITM 2027-07-28: Extra data: line 1 column 236 (char 235)",
+    "Google Flights injoignable pour CDG→NRT 2027-07-29: Extra data: line 1 column 236 (char 235)",
+    "Google Flights injoignable pour CDG→TNR 2027-07-30: Extra data: line 1 column 234 (char 233)",
+    "Google Flights injoignable pour FRA→TNR 2027-07-30: Extra data: line 1 column 234 (char 233)",
+    "Google Flights injoignable pour AMS→TNR 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
   ],
   "providers": {
     "google_flights": {
       "attempts": 69,
-      "failures": 8,
-      "sample": "Google Flights injoignable pour BRU→NRT 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+      "failures": 13,
+      "sample": "Google Flights injoignable pour BRU→NRT 2027-07-30: Extra data: line 1 column 236 (char 235)"
     }
   },
   "provider_alerts": []
