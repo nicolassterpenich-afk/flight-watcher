@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-18T13:46:03Z",
+  "ran_at": "2026-12-18T14:15:48Z",
   "source": "api",
   "watches": [
     {
@@ -7,7 +7,7 @@
       "label": "toronto 2027",
       "threshold": 700.0,
       "currency": "EUR",
-      "elapsed_s": 4.1,
+      "elapsed_s": 0.7,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
@@ -17,9 +17,11 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 34.1,
+      "elapsed_s": 24.2,
       "quotes_found": 0,
-      "errors": [],
+      "errors": [
+        "Google Flights injoignable pour AMS→NRT 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+      ],
       "status": "aucun prix"
     },
     {
@@ -27,19 +29,24 @@
       "label": "MADAGASCAR",
       "threshold": 1200.0,
       "currency": "EUR",
-      "elapsed_s": 11.5,
+      "elapsed_s": 22.5,
       "quotes_found": 0,
-      "errors": [],
+      "errors": [
+        "Google Flights injoignable pour FRA→TNR 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+      ],
       "status": "aucun prix"
     }
   ],
   "alerts_sent": 0,
-  "errors": [],
+  "errors": [
+    "Google Flights injoignable pour AMS→NRT 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
+    "Google Flights injoignable pour FRA→TNR 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+  ],
   "providers": {
     "google_flights": {
       "attempts": 69,
-      "failures": 0,
-      "sample": ""
+      "failures": 2,
+      "sample": "Google Flights injoignable pour AMS→NRT 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
     }
   },
   "provider_alerts": []
