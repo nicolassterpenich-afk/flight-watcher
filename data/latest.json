@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-19T10:15:46Z",
+  "ran_at": "2026-12-19T10:45:48Z",
   "source": "api",
   "watches": [
     {
@@ -7,7 +7,7 @@
       "label": "toronto 2027",
       "threshold": 700.0,
       "currency": "EUR",
-      "elapsed_s": 4.2,
+      "elapsed_s": 3.2,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
@@ -17,29 +17,53 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 24.8,
-      "quotes_found": 0,
-      "errors": [],
-      "status": "aucun prix"
+      "elapsed_s": 29.3,
+      "quotes_found": 5,
+      "errors": [
+        "Google Flights injoignable pour FRA→ITM 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+      ],
+      "combinations": 1,
+      "status": "ok",
+      "best_price": 1269.0,
+      "best_route": "BRU→NRT",
+      "best_depart": "2027-07-28",
+      "best_return": "2027-08-19",
+      "provider": "google_flights",
+      "airlines": [
+        "Finnair"
+      ],
+      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMjgoAmoFEgNCUlVyBRIDTlJUGhwSCjIwMjctMDgtMTkoAmoFEgNOUlRyBRIDQlJVQgEBSAGYAQE=&hl=fr&curr=EUR",
+      "reason": "au-dessus du seuil",
+      "alerted": false,
+      "stats": {
+        "count": 198,
+        "min": 1041.0,
+        "max": 1496.0,
+        "median": 1062.0,
+        "avg": 1108.48,
+        "last": 1269.0
+      }
     },
     {
       "id": "madagascar",
       "label": "MADAGASCAR",
       "threshold": 1200.0,
       "currency": "EUR",
-      "elapsed_s": 10.0,
+      "elapsed_s": 13.6,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
     }
   ],
   "alerts_sent": 0,
-  "errors": [],
+  "errors": [
+    "Google Flights injoignable pour FRA→ITM 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+  ],
   "providers": {
     "google_flights": {
       "attempts": 69,
-      "failures": 0,
-      "sample": ""
+      "failures": 1,
+      "sample": "Google Flights injoignable pour FRA→ITM 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
     }
   },
   "provider_alerts": []
