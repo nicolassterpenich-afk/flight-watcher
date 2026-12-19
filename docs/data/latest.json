@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-19T00:04:36Z",
+  "ran_at": "2026-12-19T00:45:57Z",
   "source": "api",
   "watches": [
     {
@@ -7,7 +7,7 @@
       "label": "toronto 2027",
       "threshold": 700.0,
       "currency": "EUR",
-      "elapsed_s": 3.2,
+      "elapsed_s": 8.9,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
@@ -17,29 +17,53 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 15.2,
-      "quotes_found": 0,
-      "errors": [],
-      "status": "aucun prix"
+      "elapsed_s": 39.4,
+      "quotes_found": 6,
+      "errors": [
+        "Google Flights injoignable pour AMS→NRT 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+      ],
+      "combinations": 1,
+      "status": "ok",
+      "best_price": 1496.0,
+      "best_route": "CDG→NRT",
+      "best_depart": "2027-07-30",
+      "best_return": "2027-08-21",
+      "provider": "google_flights",
+      "airlines": [
+        "Qatar Airways"
+      ],
+      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMzAoAmoFEgNDREdyBRIDTlJUGhwSCjIwMjctMDgtMjEoAmoFEgNOUlRyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
+      "reason": "au-dessus du seuil",
+      "alerted": false,
+      "stats": {
+        "count": 193,
+        "min": 1041.0,
+        "max": 1496.0,
+        "median": 1062.0,
+        "avg": 1103.46,
+        "last": 1496.0
+      }
     },
     {
       "id": "madagascar",
       "label": "MADAGASCAR",
       "threshold": 1200.0,
       "currency": "EUR",
-      "elapsed_s": 13.4,
+      "elapsed_s": 11.7,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
     }
   ],
   "alerts_sent": 0,
-  "errors": [],
+  "errors": [
+    "Google Flights injoignable pour AMS→NRT 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+  ],
   "providers": {
     "google_flights": {
       "attempts": 69,
-      "failures": 0,
-      "sample": ""
+      "failures": 1,
+      "sample": "Google Flights injoignable pour AMS→NRT 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
     }
   },
   "provider_alerts": []
