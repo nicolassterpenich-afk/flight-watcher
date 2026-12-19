@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-18T23:45:49Z",
+  "ran_at": "2026-12-19T00:04:36Z",
   "source": "api",
   "watches": [
     {
@@ -7,37 +7,17 @@
       "label": "toronto 2027",
       "threshold": 700.0,
       "currency": "EUR",
-      "elapsed_s": 4.0,
-      "quotes_found": 7,
+      "elapsed_s": 3.2,
+      "quotes_found": 0,
       "errors": [],
-      "combinations": 1,
-      "status": "ok",
-      "best_price": 442.0,
-      "best_route": "CDG→YUL",
-      "best_depart": "2027-10-05",
-      "best_return": "2027-10-20",
-      "provider": "google_flights",
-      "airlines": [
-        "Lufthansa"
-      ],
-      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMTAtMDVqBRIDQ0RHcgUSA1lVTBoaEgoyMDI3LTEwLTIwagUSA1lVTHIFEgNDREdCAQFIAZgBAQ==&hl=fr&curr=EUR",
-      "reason": "seuil déjà notifié (cooldown)",
-      "alerted": false,
-      "stats": {
-        "count": 55,
-        "min": 442.0,
-        "max": 1022.0,
-        "median": 443.0,
-        "avg": 518.4,
-        "last": 442.0
-      }
+      "status": "aucun prix"
     },
     {
       "id": "vacances-sterp-2027",
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 27.6,
+      "elapsed_s": 15.2,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
@@ -47,7 +27,7 @@
       "label": "MADAGASCAR",
       "threshold": 1200.0,
       "currency": "EUR",
-      "elapsed_s": 13.9,
+      "elapsed_s": 13.4,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
