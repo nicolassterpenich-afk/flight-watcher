@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-20T22:05:43Z",
+  "ran_at": "2026-12-20T22:46:08Z",
   "source": "api",
   "watches": [
     {
@@ -7,7 +7,7 @@
       "label": "toronto 2027",
       "threshold": 700.0,
       "currency": "EUR",
-      "elapsed_s": 0.8,
+      "elapsed_s": 3.3,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
@@ -17,17 +17,37 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 19.5,
-      "quotes_found": 0,
+      "elapsed_s": 18.2,
+      "quotes_found": 7,
       "errors": [],
-      "status": "aucun prix"
+      "combinations": 1,
+      "status": "ok",
+      "best_price": 1222.0,
+      "best_route": "FRA→KIX",
+      "best_depart": "2027-07-29",
+      "best_return": "2027-08-20",
+      "provider": "google_flights",
+      "airlines": [
+        "Cathay Pacific"
+      ],
+      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMjkoAmoFEgNGUkFyBRIDS0lYGhwSCjIwMjctMDgtMjAoAmoFEgNLSVhyBRIDRlJBQgEBSAGYAQE=&hl=fr&curr=EUR",
+      "reason": "au-dessus du seuil",
+      "alerted": false,
+      "stats": {
+        "count": 216,
+        "min": 1041.0,
+        "max": 2091.0,
+        "median": 1082.5,
+        "avg": 1126.91,
+        "last": 1222.0
+      }
     },
     {
       "id": "madagascar",
       "label": "MADAGASCAR",
       "threshold": 1200.0,
       "currency": "EUR",
-      "elapsed_s": 13.0,
+      "elapsed_s": 14.3,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
