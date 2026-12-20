@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-20T23:16:09Z",
+  "ran_at": "2026-12-20T23:46:07Z",
   "source": "api",
   "watches": [
     {
@@ -7,7 +7,7 @@
       "label": "toronto 2027",
       "threshold": 700.0,
       "currency": "EUR",
-      "elapsed_s": 4.6,
+      "elapsed_s": 4.2,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
@@ -17,37 +17,17 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 23.5,
-      "quotes_found": 7,
+      "elapsed_s": 20.1,
+      "quotes_found": 0,
       "errors": [],
-      "combinations": 1,
-      "status": "ok",
-      "best_price": 1239.0,
-      "best_route": "BRU→NRT",
-      "best_depart": "2027-07-30",
-      "best_return": "2027-08-21",
-      "provider": "google_flights",
-      "airlines": [
-        "LOT"
-      ],
-      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMzAoAmoFEgNCUlVyBRIDTlJUGhwSCjIwMjctMDgtMjEoAmoFEgNOUlRyBRIDQlJVQgEBSAGYAQE=&hl=fr&curr=EUR",
-      "reason": "au-dessus du seuil",
-      "alerted": false,
-      "stats": {
-        "count": 216,
-        "min": 1041.0,
-        "max": 2091.0,
-        "median": 1094.0,
-        "avg": 1127.81,
-        "last": 1239.0
-      }
+      "status": "aucun prix"
     },
     {
       "id": "madagascar",
       "label": "MADAGASCAR",
       "threshold": 1200.0,
       "currency": "EUR",
-      "elapsed_s": 6.4,
+      "elapsed_s": 12.0,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
