@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-20T02:45:43Z",
+  "ran_at": "2026-12-20T03:15:49Z",
   "source": "api",
   "watches": [
     {
@@ -7,7 +7,7 @@
       "label": "toronto 2027",
       "threshold": 700.0,
       "currency": "EUR",
-      "elapsed_s": 1.1,
+      "elapsed_s": 9.5,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
@@ -17,38 +17,17 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 32.8,
-      "quotes_found": 7,
+      "elapsed_s": 18.5,
+      "quotes_found": 0,
       "errors": [],
-      "combinations": 1,
-      "status": "ok",
-      "best_price": 1471.0,
-      "best_route": "AMS→ITM",
-      "best_depart": "2027-07-28",
-      "best_return": "2027-08-19",
-      "provider": "google_flights",
-      "airlines": [
-        "Finnair",
-        "JAL"
-      ],
-      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMjgoAmoFEgNBTVNyBRIDSVRNGhwSCjIwMjctMDgtMTkoAmoFEgNJVE1yBRIDQU1TQgEBSAGYAQE=&hl=fr&curr=EUR",
-      "reason": "au-dessus du seuil",
-      "alerted": false,
-      "stats": {
-        "count": 207,
-        "min": 1041.0,
-        "max": 2091.0,
-        "median": 1071.0,
-        "avg": 1119.2,
-        "last": 1471.0
-      }
+      "status": "aucun prix"
     },
     {
       "id": "madagascar",
       "label": "MADAGASCAR",
       "threshold": 1200.0,
       "currency": "EUR",
-      "elapsed_s": 12.6,
+      "elapsed_s": 10.9,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
