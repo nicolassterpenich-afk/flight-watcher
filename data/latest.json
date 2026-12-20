@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-20T05:45:46Z",
+  "ran_at": "2026-12-20T06:15:52Z",
   "source": "api",
   "watches": [
     {
@@ -7,7 +7,7 @@
       "label": "toronto 2027",
       "threshold": 700.0,
       "currency": "EUR",
-      "elapsed_s": 3.8,
+      "elapsed_s": 1.1,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
@@ -17,60 +17,29 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 49.3,
-      "quotes_found": 46,
-      "errors": [
-        "Google Flights injoignable pour CDG→NRT 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-        "Google Flights injoignable pour AMS→HND 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-        "Google Flights injoignable pour FRA→HND 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
-      ],
-      "combinations": 6,
-      "status": "ok",
-      "best_price": 1212.0,
-      "best_route": "AMS→HND",
-      "best_depart": "2027-07-29",
-      "best_return": "2027-08-20",
-      "provider": "google_flights",
-      "airlines": [
-        "Scandinavian Airlines"
-      ],
-      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMjkoAmoFEgNBTVNyBRIDSE5EGhwSCjIwMjctMDgtMjAoAmoFEgNITkRyBRIDQU1TQgEBSAGYAQE=&hl=fr&curr=EUR",
-      "reason": "au-dessus du seuil",
-      "alerted": false,
-      "stats": {
-        "count": 209,
-        "min": 1041.0,
-        "max": 2091.0,
-        "median": 1071.0,
-        "avg": 1119.78,
-        "last": 1212.0
-      }
+      "elapsed_s": 29.5,
+      "quotes_found": 0,
+      "errors": [],
+      "status": "aucun prix"
     },
     {
       "id": "madagascar",
       "label": "MADAGASCAR",
       "threshold": 1200.0,
       "currency": "EUR",
-      "elapsed_s": 21.2,
+      "elapsed_s": 13.4,
       "quotes_found": 0,
-      "errors": [
-        "Google Flights injoignable pour CDG→TNR 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
-      ],
+      "errors": [],
       "status": "aucun prix"
     }
   ],
   "alerts_sent": 0,
-  "errors": [
-    "Google Flights injoignable pour CDG→NRT 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-    "Google Flights injoignable pour AMS→HND 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-    "Google Flights injoignable pour FRA→HND 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-    "Google Flights injoignable pour CDG→TNR 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
-  ],
+  "errors": [],
   "providers": {
     "google_flights": {
       "attempts": 69,
-      "failures": 4,
-      "sample": "Google Flights injoignable pour CDG→NRT 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+      "failures": 0,
+      "sample": ""
     }
   },
   "provider_alerts": []
