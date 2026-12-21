@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-21T20:46:08Z",
+  "ran_at": "2026-12-21T21:16:05Z",
   "source": "api",
   "watches": [
     {
@@ -7,7 +7,7 @@
       "label": "toronto 2027",
       "threshold": 700.0,
       "currency": "EUR",
-      "elapsed_s": 4.1,
+      "elapsed_s": 5.1,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
@@ -17,36 +17,50 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 31.2,
-      "quotes_found": 0,
-      "errors": [
-        "Google Flights injoignable pour CDG→ITM 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+      "elapsed_s": 40.0,
+      "quotes_found": 8,
+      "errors": [],
+      "combinations": 1,
+      "status": "ok",
+      "best_price": 1506.0,
+      "best_route": "AMS→ITM",
+      "best_depart": "2027-07-29",
+      "best_return": "2027-08-20",
+      "provider": "google_flights",
+      "airlines": [
+        "Finnair",
+        "JAL"
       ],
-      "status": "aucun prix"
+      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMjkoAmoFEgNBTVNyBRIDSVRNGhwSCjIwMjctMDgtMjAoAmoFEgNJVE1yBRIDQU1TQgEBSAGYAQE=&hl=fr&curr=EUR",
+      "reason": "au-dessus du seuil",
+      "alerted": false,
+      "stats": {
+        "count": 228,
+        "min": 1041.0,
+        "max": 2091.0,
+        "median": 1097.5,
+        "avg": 1136.64,
+        "last": 1506.0
+      }
     },
     {
       "id": "madagascar",
       "label": "MADAGASCAR",
       "threshold": 1200.0,
       "currency": "EUR",
-      "elapsed_s": 17.9,
+      "elapsed_s": 11.6,
       "quotes_found": 0,
-      "errors": [
-        "Google Flights injoignable pour DUS→TNR 2027-07-29: Extra data: line 1 column 233 (char 232)"
-      ],
+      "errors": [],
       "status": "aucun prix"
     }
   ],
   "alerts_sent": 0,
-  "errors": [
-    "Google Flights injoignable pour CDG→ITM 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-    "Google Flights injoignable pour DUS→TNR 2027-07-29: Extra data: line 1 column 233 (char 232)"
-  ],
+  "errors": [],
   "providers": {
     "google_flights": {
       "attempts": 69,
-      "failures": 2,
-      "sample": "Google Flights injoignable pour CDG→ITM 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+      "failures": 0,
+      "sample": ""
     }
   },
   "provider_alerts": []
