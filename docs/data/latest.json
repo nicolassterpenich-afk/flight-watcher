@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-21T13:16:06Z",
+  "ran_at": "2026-12-21T13:46:08Z",
   "source": "api",
   "watches": [
     {
@@ -7,67 +7,27 @@
       "label": "toronto 2027",
       "threshold": 700.0,
       "currency": "EUR",
-      "elapsed_s": 1.0,
-      "quotes_found": 8,
+      "elapsed_s": 4.1,
+      "quotes_found": 0,
       "errors": [],
-      "combinations": 1,
-      "status": "ok",
-      "best_price": 1022.0,
-      "best_route": "ORY→YUL",
-      "best_depart": "2027-10-05",
-      "best_return": "2027-10-20",
-      "provider": "google_flights",
-      "airlines": [
-        "Royal Air Maroc"
-      ],
-      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMTAtMDVqBRIDT1JZcgUSA1lVTBoaEgoyMDI3LTEwLTIwagUSA1lVTHIFEgNPUllCAQFIAZgBAQ==&hl=fr&curr=EUR",
-      "reason": "au-dessus du seuil",
-      "alerted": false,
-      "stats": {
-        "count": 62,
-        "min": 442.0,
-        "max": 1022.0,
-        "median": 443.0,
-        "avg": 524.11,
-        "last": 1022.0
-      }
+      "status": "aucun prix"
     },
     {
       "id": "vacances-sterp-2027",
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 28.5,
-      "quotes_found": 12,
+      "elapsed_s": 23.3,
+      "quotes_found": 0,
       "errors": [],
-      "combinations": 2,
-      "status": "ok",
-      "best_price": 1188.0,
-      "best_route": "BRU→HND",
-      "best_depart": "2027-07-30",
-      "best_return": "2027-08-21",
-      "provider": "google_flights",
-      "airlines": [
-        "Scandinavian Airlines"
-      ],
-      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMzAoAmoFEgNCUlVyBRIDSE5EGhwSCjIwMjctMDgtMjEoAmoFEgNITkRyBRIDQlJVQgEBSAGYAQE=&hl=fr&curr=EUR",
-      "reason": "au-dessus du seuil",
-      "alerted": false,
-      "stats": {
-        "count": 221,
-        "min": 1041.0,
-        "max": 2091.0,
-        "median": 1094.0,
-        "avg": 1131.72,
-        "last": 1188.0
-      }
+      "status": "aucun prix"
     },
     {
       "id": "madagascar",
       "label": "MADAGASCAR",
       "threshold": 1200.0,
       "currency": "EUR",
-      "elapsed_s": 11.5,
+      "elapsed_s": 4.6,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
