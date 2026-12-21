@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-21T22:46:15Z",
+  "ran_at": "2026-12-21T23:16:07Z",
   "source": "api",
   "watches": [
     {
@@ -7,7 +7,7 @@
       "label": "toronto 2027",
       "threshold": 700.0,
       "currency": "EUR",
-      "elapsed_s": 8.4,
+      "elapsed_s": 1.0,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
@@ -17,49 +17,55 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 26.8,
-      "quotes_found": 8,
-      "errors": [],
-      "combinations": 1,
-      "status": "ok",
-      "best_price": 1249.0,
-      "best_route": "AMS→HND",
-      "best_depart": "2027-07-28",
-      "best_return": "2027-08-19",
-      "provider": "google_flights",
-      "airlines": [
-        "Scandinavian Airlines"
+      "elapsed_s": 37.7,
+      "quotes_found": 0,
+      "errors": [
+        "Google Flights injoignable pour AMS→NRT 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
+        "Google Flights injoignable pour AMS→HND 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
       ],
-      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMjgoAmoFEgNBTVNyBRIDSE5EGhwSCjIwMjctMDgtMTkoAmoFEgNITkRyBRIDQU1TQgEBSAGYAQE=&hl=fr&curr=EUR",
-      "reason": "au-dessus du seuil",
-      "alerted": false,
-      "stats": {
-        "count": 231,
-        "min": 1041.0,
-        "max": 2091.0,
-        "median": 1107.0,
-        "avg": 1137.95,
-        "last": 1249.0
-      }
+      "status": "aucun prix"
     },
     {
       "id": "madagascar",
       "label": "MADAGASCAR",
       "threshold": 1200.0,
       "currency": "EUR",
-      "elapsed_s": 9.0,
-      "quotes_found": 0,
+      "elapsed_s": 8.3,
+      "quotes_found": 4,
       "errors": [],
-      "status": "aucun prix"
+      "combinations": 1,
+      "status": "ok",
+      "best_price": 1501.0,
+      "best_route": "CDG→TNR",
+      "best_depart": "2027-07-30",
+      "best_return": "2027-08-21",
+      "provider": "google_flights",
+      "airlines": [
+        "Kenya Airways"
+      ],
+      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDctMzBqBRIDQ0RHcgUSA1ROUhoaEgoyMDI3LTA4LTIxagUSA1ROUnIFEgNDREdCAQFIAZgBAQ==&hl=fr&curr=EUR",
+      "reason": "au-dessus du seuil",
+      "alerted": false,
+      "stats": {
+        "count": 75,
+        "min": 1384.0,
+        "max": 1843.0,
+        "median": 1464.0,
+        "avg": 1506.29,
+        "last": 1501.0
+      }
     }
   ],
   "alerts_sent": 0,
-  "errors": [],
+  "errors": [
+    "Google Flights injoignable pour AMS→NRT 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
+    "Google Flights injoignable pour AMS→HND 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+  ],
   "providers": {
     "google_flights": {
       "attempts": 69,
-      "failures": 0,
-      "sample": ""
+      "failures": 2,
+      "sample": "Google Flights injoignable pour AMS→NRT 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
     }
   },
   "provider_alerts": []
