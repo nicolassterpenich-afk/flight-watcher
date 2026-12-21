@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-21T14:46:07Z",
+  "ran_at": "2026-12-21T15:16:13Z",
   "source": "api",
   "watches": [
     {
@@ -7,7 +7,7 @@
       "label": "toronto 2027",
       "threshold": 700.0,
       "currency": "EUR",
-      "elapsed_s": 3.9,
+      "elapsed_s": 3.4,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
@@ -17,54 +17,29 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 26.8,
-      "quotes_found": 8,
-      "errors": [
-        "Google Flights injoignable pour FRA→KIX 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
-      ],
-      "combinations": 1,
-      "status": "ok",
-      "best_price": 1309.0,
-      "best_route": "AMS→KIX",
-      "best_depart": "2027-07-28",
-      "best_return": "2027-08-19",
-      "provider": "google_flights",
-      "airlines": [
-        "Finnair",
-        "JAL"
-      ],
-      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMjgoAmoFEgNBTVNyBRIDS0lYGhwSCjIwMjctMDgtMTkoAmoFEgNLSVhyBRIDQU1TQgEBSAGYAQE=&hl=fr&curr=EUR",
-      "reason": "au-dessus du seuil",
-      "alerted": false,
-      "stats": {
-        "count": 222,
-        "min": 1041.0,
-        "max": 2091.0,
-        "median": 1094.0,
-        "avg": 1132.52,
-        "last": 1309.0
-      }
+      "elapsed_s": 23.5,
+      "quotes_found": 0,
+      "errors": [],
+      "status": "aucun prix"
     },
     {
       "id": "madagascar",
       "label": "MADAGASCAR",
       "threshold": 1200.0,
       "currency": "EUR",
-      "elapsed_s": 16.3,
+      "elapsed_s": 9.7,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
     }
   ],
   "alerts_sent": 0,
-  "errors": [
-    "Google Flights injoignable pour FRA→KIX 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
-  ],
+  "errors": [],
   "providers": {
     "google_flights": {
       "attempts": 69,
-      "failures": 1,
-      "sample": "Google Flights injoignable pour FRA→KIX 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+      "failures": 0,
+      "sample": ""
     }
   },
   "provider_alerts": []
