@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-21T16:46:06Z",
+  "ran_at": "2026-12-21T17:16:08Z",
   "source": "api",
   "watches": [
     {
@@ -7,7 +7,7 @@
       "label": "toronto 2027",
       "threshold": 700.0,
       "currency": "EUR",
-      "elapsed_s": 8.8,
+      "elapsed_s": 4.4,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
@@ -17,10 +17,32 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 25.1,
-      "quotes_found": 0,
-      "errors": [],
-      "status": "aucun prix"
+      "elapsed_s": 42.0,
+      "quotes_found": 8,
+      "errors": [
+        "Google Flights injoignable pour BRU→HND 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+      ],
+      "combinations": 1,
+      "status": "ok",
+      "best_price": 1269.0,
+      "best_route": "FRA→HND",
+      "best_depart": "2027-07-29",
+      "best_return": "2027-08-20",
+      "provider": "google_flights",
+      "airlines": [
+        "Emirates"
+      ],
+      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMjkoAmoFEgNGUkFyBRIDSE5EGhwSCjIwMjctMDgtMjAoAmoFEgNITkRyBRIDRlJBQgEBSAGYAQE=&hl=fr&curr=EUR",
+      "reason": "au-dessus du seuil",
+      "alerted": false,
+      "stats": {
+        "count": 223,
+        "min": 1041.0,
+        "max": 2091.0,
+        "median": 1094.0,
+        "avg": 1133.13,
+        "last": 1269.0
+      }
     },
     {
       "id": "madagascar",
@@ -34,12 +56,14 @@
     }
   ],
   "alerts_sent": 0,
-  "errors": [],
+  "errors": [
+    "Google Flights injoignable pour BRU→HND 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+  ],
   "providers": {
     "google_flights": {
       "attempts": 69,
-      "failures": 0,
-      "sample": ""
+      "failures": 1,
+      "sample": "Google Flights injoignable pour BRU→HND 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
     }
   },
   "provider_alerts": []
