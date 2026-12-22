@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-22T02:16:32Z",
+  "ran_at": "2026-12-22T02:46:10Z",
   "source": "api",
   "watches": [
     {
@@ -17,9 +17,12 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 23.7,
+      "elapsed_s": 43.5,
       "quotes_found": 0,
-      "errors": [],
+      "errors": [
+        "Google Flights injoignable pour FRA→HND 2027-07-28: Extra data: line 1 column 235 (char 234)",
+        "Google Flights injoignable pour FRA→HND 2027-07-30: Extra data: line 1 column 235 (char 234)"
+      ],
       "status": "aucun prix"
     },
     {
@@ -27,19 +30,25 @@
       "label": "MADAGASCAR",
       "threshold": 1200.0,
       "currency": "EUR",
-      "elapsed_s": 6.3,
+      "elapsed_s": 20.1,
       "quotes_found": 0,
-      "errors": [],
+      "errors": [
+        "Google Flights injoignable pour LUX→TNR 2027-07-28: Extra data: line 1 column 236 (char 235)"
+      ],
       "status": "aucun prix"
     }
   ],
   "alerts_sent": 0,
-  "errors": [],
+  "errors": [
+    "Google Flights injoignable pour FRA→HND 2027-07-28: Extra data: line 1 column 235 (char 234)",
+    "Google Flights injoignable pour FRA→HND 2027-07-30: Extra data: line 1 column 235 (char 234)",
+    "Google Flights injoignable pour LUX→TNR 2027-07-28: Extra data: line 1 column 236 (char 235)"
+  ],
   "providers": {
     "google_flights": {
       "attempts": 69,
-      "failures": 0,
-      "sample": ""
+      "failures": 3,
+      "sample": "Google Flights injoignable pour FRA→HND 2027-07-28: Extra data: line 1 column 235 (char 234)"
     }
   },
   "provider_alerts": []
