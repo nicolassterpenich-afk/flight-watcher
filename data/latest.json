@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-22T08:16:09Z",
+  "ran_at": "2026-12-22T08:46:07Z",
   "source": "api",
   "watches": [
     {
@@ -7,67 +7,41 @@
       "label": "toronto 2027",
       "threshold": 700.0,
       "currency": "EUR",
-      "elapsed_s": 8.9,
-      "quotes_found": 16,
-      "errors": [
-        "Google Flights injoignable pour BRU→YUL 2027-10-05: Extra data: line 1 column 235 (char 234)"
-      ],
-      "combinations": 2,
-      "status": "ok",
-      "best_price": 442.0,
-      "best_route": "CDG→YUL",
-      "best_depart": "2027-10-05",
-      "best_return": "2027-10-20",
-      "provider": "google_flights",
-      "airlines": [
-        "Lufthansa"
-      ],
-      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMTAtMDVqBRIDQ0RHcgUSA1lVTBoaEgoyMDI3LTEwLTIwagUSA1lVTHIFEgNDREdCAQFIAZgBAQ==&hl=fr&curr=EUR",
-      "reason": "nouveau_plus_bas",
-      "alerted": true,
-      "stats": {
-        "count": 67,
-        "min": 442.0,
-        "max": 1022.0,
-        "median": 443.0,
-        "avg": 537.61,
-        "last": 442.0
-      }
+      "elapsed_s": 8.5,
+      "quotes_found": 0,
+      "errors": [],
+      "status": "aucun prix"
     },
     {
       "id": "vacances-sterp-2027",
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 59.1,
-      "quotes_found": 141,
+      "elapsed_s": 43.8,
+      "quotes_found": 16,
       "errors": [
-        "Google Flights injoignable pour BRU→HND 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-        "Google Flights injoignable pour BRU→KIX 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-        "Google Flights injoignable pour BRU→ITM 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-        "Google Flights injoignable pour CDG→NRT 2027-07-30: Extra data: line 1 column 235 (char 234)",
-        "Google Flights injoignable pour CDG→KIX 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+        "Google Flights injoignable pour CDG→NRT 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
       ],
-      "combinations": 21,
+      "combinations": 2,
       "status": "ok",
-      "best_price": 1052.0,
-      "best_route": "FRA→NRT",
-      "best_depart": "2027-07-28",
-      "best_return": "2027-08-19",
+      "best_price": 1270.0,
+      "best_route": "FRA→HND",
+      "best_depart": "2027-07-29",
+      "best_return": "2027-08-20",
       "provider": "google_flights",
       "airlines": [
-        "Etihad"
+        "Emirates"
       ],
-      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMjgoAmoFEgNGUkFyBRIDTlJUGhwSCjIwMjctMDgtMTkoAmoFEgNOUlRyBRIDRlJBQgEBSAGYAQE=&hl=fr&curr=EUR",
+      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMjkoAmoFEgNGUkFyBRIDSE5EGhwSCjIwMjctMDgtMjAoAmoFEgNITkRyBRIDRlJBQgEBSAGYAQE=&hl=fr&curr=EUR",
       "reason": "au-dessus du seuil",
       "alerted": false,
       "stats": {
-        "count": 238,
+        "count": 239,
         "min": 1041.0,
         "max": 2091.0,
         "median": 1107.0,
-        "avg": 1142.18,
-        "last": 1052.0
+        "avg": 1142.71,
+        "last": 1270.0
       }
     },
     {
@@ -75,49 +49,21 @@
       "label": "MADAGASCAR",
       "threshold": 1200.0,
       "currency": "EUR",
-      "elapsed_s": 23.0,
-      "quotes_found": 4,
-      "errors": [
-        "Google Flights injoignable pour BRU→TNR 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-        "Google Flights injoignable pour BRU→TNR 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
-      ],
-      "combinations": 1,
-      "status": "ok",
-      "best_price": 1995.0,
-      "best_route": "CDG→TNR",
-      "best_depart": "2027-07-29",
-      "best_return": "2027-08-20",
-      "provider": "google_flights",
-      "airlines": [
-        "Ethiopian"
-      ],
-      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDctMjlqBRIDQ0RHcgUSA1ROUhoaEgoyMDI3LTA4LTIwagUSA1ROUnIFEgNDREdCAQFIAZgBAQ==&hl=fr&curr=EUR",
-      "reason": "au-dessus du seuil",
-      "alerted": false,
-      "stats": {
-        "count": 78,
-        "min": 1384.0,
-        "max": 1995.0,
-        "median": 1464.0,
-        "avg": 1512.42,
-        "last": 1995.0
-      }
+      "elapsed_s": 9.1,
+      "quotes_found": 0,
+      "errors": [],
+      "status": "aucun prix"
     }
   ],
-  "alerts_sent": 1,
+  "alerts_sent": 0,
   "errors": [
-    "Google Flights injoignable pour BRU→YUL 2027-10-05: Extra data: line 1 column 235 (char 234)",
-    "Google Flights injoignable pour BRU→HND 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-    "Google Flights injoignable pour BRU→KIX 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-    "Google Flights injoignable pour BRU→ITM 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-    "Google Flights injoignable pour BRU→TNR 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-    "Google Flights injoignable pour BRU→TNR 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+    "Google Flights injoignable pour CDG→NRT 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
   ],
   "providers": {
     "google_flights": {
       "attempts": 69,
-      "failures": 11,
-      "sample": "Google Flights injoignable pour BRU→YUL 2027-10-05: Extra data: line 1 column 235 (char 234)"
+      "failures": 1,
+      "sample": "Google Flights injoignable pour CDG→NRT 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
     }
   },
   "provider_alerts": []
