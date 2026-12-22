@@ -97,12 +97,12 @@
     "last_alert_at": "2026-12-22T08:16:18Z",
     "last_alert_price": 442.0,
     "last_alert_reason": "nouveau_plus_bas",
-    "last_checked_at": "2026-12-22T09:16:12Z",
-    "last_price": 597.0
+    "last_checked_at": "2026-12-22T16:16:11Z",
+    "last_price": 1023.0
   },
   "vacances-sterp-2027": {
     "best_ever": 1037.0,
-    "last_checked_at": "2026-12-22T15:46:31Z",
-    "last_price": 1465.0
+    "last_checked_at": "2026-12-22T16:16:55Z",
+    "last_price": 1108.0
   }
 }
