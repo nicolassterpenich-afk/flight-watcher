@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-23T20:16:27Z",
+  "ran_at": "2026-12-23T20:25:03Z",
   "source": "api",
   "watches": [
     {
@@ -7,12 +7,9 @@
       "label": "toronto 2027",
       "threshold": 700.0,
       "currency": "EUR",
-      "elapsed_s": 26.6,
+      "elapsed_s": 4.4,
       "quotes_found": 0,
-      "errors": [
-        "Google Flights injoignable pour ORY→YUL 2027-10-05: Google Flights returned HTTP 429. The request may have been blocked or rate-limited.",
-        "Google Flights injoignable pour CDG→YUL 2027-10-05: Google Flights returned HTTP 429. The request may have been blocked or rate-limited."
-      ],
+      "errors": [],
       "status": "aucun prix"
     },
     {
@@ -20,50 +17,49 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 169.5,
-      "quotes_found": 0,
-      "errors": [
-        "Google Flights injoignable pour BRU→KIX 2027-07-28: Google Flights returned HTTP 429. The request may have been blocked or rate-limited.",
-        "Google Flights injoignable pour BRU→KIX 2027-07-29: Google Flights returned HTTP 429. The request may have been blocked or rate-limited.",
-        "Google Flights injoignable pour CDG→NRT 2027-07-29: Google Flights returned HTTP 429. The request may have been blocked or rate-limited.",
-        "Google Flights injoignable pour AMS→KIX 2027-07-29: Google Flights returned HTTP 429. The request may have been blocked or rate-limited.",
-        "Google Flights injoignable pour FRA→NRT 2027-07-29: Google Flights returned HTTP 429. The request may have been blocked or rate-limited."
+      "elapsed_s": 27.5,
+      "quotes_found": 28,
+      "errors": [],
+      "combinations": 4,
+      "status": "ok",
+      "best_price": 1255.0,
+      "best_route": "AMS→HND",
+      "best_depart": "2027-07-28",
+      "best_return": "2027-08-19",
+      "provider": "google_flights",
+      "airlines": [
+        "British Airways"
       ],
-      "status": "aucun prix"
+      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMjgoAmoFEgNBTVNyBRIDSE5EGhwSCjIwMjctMDgtMTkoAmoFEgNITkRyBRIDQU1TQgEBSAGYAQE=&hl=fr&curr=EUR",
+      "reason": "au-dessus du seuil",
+      "alerted": false,
+      "stats": {
+        "count": 259,
+        "min": 1041.0,
+        "max": 2091.0,
+        "median": 1107.0,
+        "avg": 1156.68,
+        "last": 1255.0
+      }
     },
     {
       "id": "madagascar",
       "label": "MADAGASCAR",
       "threshold": 1200.0,
       "currency": "EUR",
-      "elapsed_s": 88.6,
+      "elapsed_s": 9.0,
       "quotes_found": 0,
-      "errors": [
-        "Google Flights injoignable pour BRU→TNR 2027-07-30: Google Flights returned HTTP 429. The request may have been blocked or rate-limited.",
-        "Google Flights injoignable pour BRU→TNR 2027-07-28: Google Flights returned HTTP 429. The request may have been blocked or rate-limited.",
-        "Google Flights injoignable pour CDG→TNR 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-        "Google Flights injoignable pour FRA→TNR 2027-07-30: Google Flights returned HTTP 429. The request may have been blocked or rate-limited.",
-        "Google Flights injoignable pour FRA→TNR 2027-07-29: Google Flights returned HTTP 429. The request may have been blocked or rate-limited."
-      ],
+      "errors": [],
       "status": "aucun prix"
     }
   ],
   "alerts_sent": 0,
-  "errors": [
-    "Google Flights injoignable pour ORY→YUL 2027-10-05: Google Flights returned HTTP 429. The request may have been blocked or rate-limited.",
-    "Google Flights injoignable pour CDG→YUL 2027-10-05: Google Flights returned HTTP 429. The request may have been blocked or rate-limited.",
-    "Google Flights injoignable pour BRU→KIX 2027-07-28: Google Flights returned HTTP 429. The request may have been blocked or rate-limited.",
-    "Google Flights injoignable pour BRU→KIX 2027-07-29: Google Flights returned HTTP 429. The request may have been blocked or rate-limited.",
-    "Google Flights injoignable pour CDG→NRT 2027-07-29: Google Flights returned HTTP 429. The request may have been blocked or rate-limited.",
-    "Google Flights injoignable pour BRU→TNR 2027-07-30: Google Flights returned HTTP 429. The request may have been blocked or rate-limited.",
-    "Google Flights injoignable pour BRU→TNR 2027-07-28: Google Flights returned HTTP 429. The request may have been blocked or rate-limited.",
-    "Google Flights injoignable pour CDG→TNR 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
-  ],
+  "errors": [],
   "providers": {
     "google_flights": {
       "attempts": 69,
-      "failures": 15,
-      "sample": "Google Flights injoignable pour ORY→YUL 2027-10-05: Google Flights returned HTTP 429. The request may have been blocked or rate-limited."
+      "failures": 0,
+      "sample": ""
     }
   },
   "provider_alerts": []
