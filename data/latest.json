@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-23T18:16:10Z",
+  "ran_at": "2026-12-23T18:46:08Z",
   "source": "api",
   "watches": [
     {
@@ -7,7 +7,7 @@
       "label": "toronto 2027",
       "threshold": 700.0,
       "currency": "EUR",
-      "elapsed_s": 3.8,
+      "elapsed_s": 1.6,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
@@ -17,78 +17,29 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 48.4,
-      "quotes_found": 49,
-      "errors": [
-        "Google Flights injoignable pour BRU→NRT 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-        "Google Flights injoignable pour BRU→ITM 2027-07-28: Extra data: line 1 column 236 (char 235)",
-        "Google Flights injoignable pour CDG→HND 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-        "Google Flights injoignable pour AMS→KIX 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
-      ],
-      "combinations": 7,
-      "status": "ok",
-      "best_price": 1269.0,
-      "best_route": "FRA→NRT",
-      "best_depart": "2027-07-29",
-      "best_return": "2027-08-20",
-      "provider": "google_flights",
-      "airlines": [
-        "Emirates"
-      ],
-      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMjkoAmoFEgNGUkFyBRIDTlJUGhwSCjIwMjctMDgtMjAoAmoFEgNOUlRyBRIDRlJBQgEBSAGYAQE=&hl=fr&curr=EUR",
-      "reason": "au-dessus du seuil",
-      "alerted": false,
-      "stats": {
-        "count": 258,
-        "min": 1041.0,
-        "max": 2091.0,
-        "median": 1107.0,
-        "avg": 1156.3,
-        "last": 1269.0
-      }
+      "elapsed_s": 29.9,
+      "quotes_found": 0,
+      "errors": [],
+      "status": "aucun prix"
     },
     {
       "id": "madagascar",
       "label": "MADAGASCAR",
       "threshold": 1200.0,
       "currency": "EUR",
-      "elapsed_s": 15.6,
-      "quotes_found": 7,
+      "elapsed_s": 5.7,
+      "quotes_found": 0,
       "errors": [],
-      "combinations": 1,
-      "status": "ok",
-      "best_price": 1501.0,
-      "best_route": "CDG→TNR",
-      "best_depart": "2027-07-30",
-      "best_return": "2027-08-21",
-      "provider": "google_flights",
-      "airlines": [
-        "Kenya Airways"
-      ],
-      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDctMzBqBRIDQ0RHcgUSA1ROUhoaEgoyMDI3LTA4LTIxagUSA1ROUnIFEgNDREdCAQFIAZgBAQ==&hl=fr&curr=EUR",
-      "reason": "au-dessus du seuil",
-      "alerted": false,
-      "stats": {
-        "count": 82,
-        "min": 1384.0,
-        "max": 1995.0,
-        "median": 1464.0,
-        "avg": 1511.46,
-        "last": 1501.0
-      }
+      "status": "aucun prix"
     }
   ],
   "alerts_sent": 0,
-  "errors": [
-    "Google Flights injoignable pour BRU→NRT 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-    "Google Flights injoignable pour BRU→ITM 2027-07-28: Extra data: line 1 column 236 (char 235)",
-    "Google Flights injoignable pour CDG→HND 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
-  ],
+  "errors": [],
   "providers": {
     "google_flights": {
       "attempts": 69,
-      "failures": 4,
-      "sample": "Google Flights injoignable pour BRU→NRT 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+      "failures": 0,
+      "sample": ""
     }
   },
   "provider_alerts": []
