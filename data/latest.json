@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-23T13:46:10Z",
+  "ran_at": "2026-12-23T14:16:12Z",
   "source": "api",
   "watches": [
     {
@@ -7,7 +7,7 @@
       "label": "toronto 2027",
       "threshold": 700.0,
       "currency": "EUR",
-      "elapsed_s": 1.0,
+      "elapsed_s": 0.9,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
@@ -17,7 +17,7 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 18.9,
+      "elapsed_s": 19.5,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
@@ -27,7 +27,7 @@
       "label": "MADAGASCAR",
       "threshold": 1200.0,
       "currency": "EUR",
-      "elapsed_s": 13.4,
+      "elapsed_s": 5.6,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
