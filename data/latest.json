@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-23T15:46:09Z",
+  "ran_at": "2026-12-23T16:16:32Z",
   "source": "api",
   "watches": [
     {
@@ -17,7 +17,7 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 16.9,
+      "elapsed_s": 20.6,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
@@ -27,7 +27,7 @@
       "label": "MADAGASCAR",
       "threshold": 1200.0,
       "currency": "EUR",
-      "elapsed_s": 7.9,
+      "elapsed_s": 7.8,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
