@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-23T00:40:12Z",
+  "ran_at": "2026-12-23T01:16:11Z",
   "source": "api",
   "watches": [
     {
@@ -7,7 +7,7 @@
       "label": "toronto 2027",
       "threshold": 700.0,
       "currency": "EUR",
-      "elapsed_s": 1.1,
+      "elapsed_s": 1.0,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
@@ -17,11 +17,9 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 31.1,
+      "elapsed_s": 36.1,
       "quotes_found": 0,
-      "errors": [
-        "Google Flights injoignable pour BRU→KIX 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
-      ],
+      "errors": [],
       "status": "aucun prix"
     },
     {
@@ -29,21 +27,19 @@
       "label": "MADAGASCAR",
       "threshold": 1200.0,
       "currency": "EUR",
-      "elapsed_s": 14.3,
+      "elapsed_s": 10.8,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
     }
   ],
   "alerts_sent": 0,
-  "errors": [
-    "Google Flights injoignable pour BRU→KIX 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
-  ],
+  "errors": [],
   "providers": {
     "google_flights": {
       "attempts": 69,
-      "failures": 1,
-      "sample": "Google Flights injoignable pour BRU→KIX 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+      "failures": 0,
+      "sample": ""
     }
   },
   "provider_alerts": []
