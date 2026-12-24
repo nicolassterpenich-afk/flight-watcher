@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-24T22:16:15Z",
+  "ran_at": "2026-12-24T22:46:10Z",
   "source": "api",
   "watches": [
     {
@@ -7,29 +7,71 @@
       "label": "toronto 2027",
       "threshold": 700.0,
       "currency": "EUR",
-      "elapsed_s": 0.9,
-      "quotes_found": 0,
+      "elapsed_s": 4.1,
+      "quotes_found": 19,
       "errors": [],
-      "status": "aucun prix"
+      "combinations": 3,
+      "status": "ok",
+      "best_price": 443.0,
+      "best_route": "CDG→YUL",
+      "best_depart": "2027-10-05",
+      "best_return": "2027-10-20",
+      "provider": "google_flights",
+      "airlines": [
+        "Lufthansa"
+      ],
+      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMTAtMDVqBRIDQ0RHcgUSA1lVTBoaEgoyMDI3LTEwLTIwagUSA1lVTHIFEgNDREdCAQFIAZgBAQ==&hl=fr&curr=EUR",
+      "reason": "seuil_rappel",
+      "alerted": true,
+      "stats": {
+        "count": 73,
+        "min": 442.0,
+        "max": 1023.0,
+        "median": 443.0,
+        "avg": 549.74,
+        "last": 443.0
+      }
     },
     {
       "id": "vacances-sterp-2027",
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 14.9,
-      "quotes_found": 0,
+      "elapsed_s": 29.6,
+      "quotes_found": 270,
       "errors": [],
-      "status": "aucun prix"
+      "combinations": 39,
+      "status": "ok",
+      "best_price": 1050.0,
+      "best_route": "FRA→NRT",
+      "best_depart": "2027-07-28",
+      "best_return": "2027-08-19",
+      "provider": "google_flights",
+      "airlines": [
+        "Etihad"
+      ],
+      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMjgoAmoFEgNGUkFyBRIDTlJUGhwSCjIwMjctMDgtMTkoAmoFEgNOUlRyBRIDRlJBQgEBSAGYAQE=&hl=fr&curr=EUR",
+      "reason": "au-dessus du seuil",
+      "alerted": false,
+      "stats": {
+        "count": 264,
+        "min": 1041.0,
+        "max": 2091.0,
+        "median": 1107.0,
+        "avg": 1159.49,
+        "last": 1050.0
+      }
     },
     {
       "id": "madagascar",
       "label": "MADAGASCAR",
       "threshold": 1200.0,
       "currency": "EUR",
-      "elapsed_s": 12.1,
+      "elapsed_s": 17.1,
       "quotes_found": 4,
-      "errors": [],
+      "errors": [
+        "Google Flights injoignable pour FRA→TNR 2027-07-28: Extra data: line 1 column 236 (char 235)"
+      ],
       "combinations": 1,
       "status": "ok",
       "best_price": 1501.0,
@@ -44,22 +86,24 @@
       "reason": "au-dessus du seuil",
       "alerted": false,
       "stats": {
-        "count": 85,
+        "count": 86,
         "min": 1384.0,
         "max": 1995.0,
         "median": 1464.0,
-        "avg": 1516.91,
+        "avg": 1516.72,
         "last": 1501.0
       }
     }
   ],
-  "alerts_sent": 0,
-  "errors": [],
+  "alerts_sent": 1,
+  "errors": [
+    "Google Flights injoignable pour FRA→TNR 2027-07-28: Extra data: line 1 column 236 (char 235)"
+  ],
   "providers": {
     "google_flights": {
       "attempts": 69,
-      "failures": 0,
-      "sample": ""
+      "failures": 1,
+      "sample": "Google Flights injoignable pour FRA→TNR 2027-07-28: Extra data: line 1 column 236 (char 235)"
     }
   },
   "provider_alerts": []
