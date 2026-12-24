@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-24T07:46:10Z",
+  "ran_at": "2026-12-24T08:16:12Z",
   "source": "api",
   "watches": [
     {
@@ -7,7 +7,7 @@
       "label": "toronto 2027",
       "threshold": 700.0,
       "currency": "EUR",
-      "elapsed_s": 0.9,
+      "elapsed_s": 0.8,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
@@ -17,11 +17,9 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 22.6,
+      "elapsed_s": 13.8,
       "quotes_found": 0,
-      "errors": [
-        "Google Flights injoignable pour FRA→ITM 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
-      ],
+      "errors": [],
       "status": "aucun prix"
     },
     {
@@ -29,21 +27,23 @@
       "label": "MADAGASCAR",
       "threshold": 1200.0,
       "currency": "EUR",
-      "elapsed_s": 9.7,
+      "elapsed_s": 13.5,
       "quotes_found": 0,
-      "errors": [],
+      "errors": [
+        "Google Flights injoignable pour AMS→TNR 2027-07-30: Extra data: line 1 column 234 (char 233)"
+      ],
       "status": "aucun prix"
     }
   ],
   "alerts_sent": 0,
   "errors": [
-    "Google Flights injoignable pour FRA→ITM 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+    "Google Flights injoignable pour AMS→TNR 2027-07-30: Extra data: line 1 column 234 (char 233)"
   ],
   "providers": {
     "google_flights": {
       "attempts": 69,
       "failures": 1,
-      "sample": "Google Flights injoignable pour FRA→ITM 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+      "sample": "Google Flights injoignable pour AMS→TNR 2027-07-30: Extra data: line 1 column 234 (char 233)"
     }
   },
   "provider_alerts": []
