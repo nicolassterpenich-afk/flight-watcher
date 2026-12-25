@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-25T05:16:07Z",
+  "ran_at": "2026-12-25T05:46:10Z",
   "source": "api",
   "watches": [
     {
@@ -7,11 +7,9 @@
       "label": "toronto 2027",
       "threshold": 700.0,
       "currency": "EUR",
-      "elapsed_s": 8.4,
+      "elapsed_s": 3.4,
       "quotes_found": 0,
-      "errors": [
-        "Google Flights injoignable pour ORY→YUL 2027-10-05: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
-      ],
+      "errors": [],
       "status": "aucun prix"
     },
     {
@@ -19,34 +17,50 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 22.5,
-      "quotes_found": 0,
-      "errors": [
-        "Google Flights injoignable pour AMS→KIX 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+      "elapsed_s": 20.1,
+      "quotes_found": 8,
+      "errors": [],
+      "combinations": 1,
+      "status": "ok",
+      "best_price": 1494.0,
+      "best_route": "AMS→ITM",
+      "best_depart": "2027-07-29",
+      "best_return": "2027-08-20",
+      "provider": "google_flights",
+      "airlines": [
+        "Finnair",
+        "JAL"
       ],
-      "status": "aucun prix"
+      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMjkoAmoFEgNBTVNyBRIDSVRNGhwSCjIwMjctMDgtMjAoAmoFEgNJVE1yBRIDQU1TQgEBSAGYAQE=&hl=fr&curr=EUR",
+      "reason": "au-dessus du seuil",
+      "alerted": false,
+      "stats": {
+        "count": 267,
+        "min": 1041.0,
+        "max": 2091.0,
+        "median": 1107.0,
+        "avg": 1162.28,
+        "last": 1494.0
+      }
     },
     {
       "id": "madagascar",
       "label": "MADAGASCAR",
       "threshold": 1200.0,
       "currency": "EUR",
-      "elapsed_s": 8.5,
+      "elapsed_s": 5.5,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
     }
   ],
   "alerts_sent": 0,
-  "errors": [
-    "Google Flights injoignable pour ORY→YUL 2027-10-05: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-    "Google Flights injoignable pour AMS→KIX 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
-  ],
+  "errors": [],
   "providers": {
     "google_flights": {
       "attempts": 69,
-      "failures": 2,
-      "sample": "Google Flights injoignable pour ORY→YUL 2027-10-05: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+      "failures": 0,
+      "sample": ""
     }
   },
   "provider_alerts": []
