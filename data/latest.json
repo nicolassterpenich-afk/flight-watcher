@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-25T06:16:19Z",
+  "ran_at": "2026-12-25T06:46:08Z",
   "source": "api",
   "watches": [
     {
@@ -7,11 +7,9 @@
       "label": "toronto 2027",
       "threshold": 700.0,
       "currency": "EUR",
-      "elapsed_s": 9.1,
+      "elapsed_s": 8.5,
       "quotes_found": 0,
-      "errors": [
-        "Google Flights injoignable pour BRU→YUL 2027-10-05: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
-      ],
+      "errors": [],
       "status": "aucun prix"
     },
     {
@@ -19,40 +17,19 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 35.3,
-      "quotes_found": 21,
+      "elapsed_s": 24.4,
+      "quotes_found": 0,
       "errors": [
-        "Google Flights injoignable pour BRU→NRT 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-        "Google Flights injoignable pour CDG→ITM 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+        "Google Flights injoignable pour BRU→ITM 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
       ],
-      "combinations": 3,
-      "status": "ok",
-      "best_price": 1369.0,
-      "best_route": "CDG→NRT",
-      "best_depart": "2027-07-29",
-      "best_return": "2027-08-20",
-      "provider": "google_flights",
-      "airlines": [
-        "THAI"
-      ],
-      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMjkoAmoFEgNDREdyBRIDTlJUGhwSCjIwMjctMDgtMjAoAmoFEgNOUlRyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
-      "reason": "au-dessus du seuil",
-      "alerted": false,
-      "stats": {
-        "count": 268,
-        "min": 1041.0,
-        "max": 2091.0,
-        "median": 1107.0,
-        "avg": 1163.06,
-        "last": 1369.0
-      }
+      "status": "aucun prix"
     },
     {
       "id": "madagascar",
       "label": "MADAGASCAR",
       "threshold": 1200.0,
       "currency": "EUR",
-      "elapsed_s": 17.5,
+      "elapsed_s": 9.0,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
@@ -60,15 +37,13 @@
   ],
   "alerts_sent": 0,
   "errors": [
-    "Google Flights injoignable pour BRU→YUL 2027-10-05: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-    "Google Flights injoignable pour BRU→NRT 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-    "Google Flights injoignable pour CDG→ITM 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+    "Google Flights injoignable pour BRU→ITM 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
   ],
   "providers": {
     "google_flights": {
       "attempts": 69,
-      "failures": 3,
-      "sample": "Google Flights injoignable pour BRU→YUL 2027-10-05: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+      "failures": 1,
+      "sample": "Google Flights injoignable pour BRU→ITM 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
     }
   },
   "provider_alerts": []
