@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-25T21:46:11Z",
+  "ran_at": "2026-12-25T22:16:08Z",
   "source": "api",
   "watches": [
     {
@@ -7,7 +7,7 @@
       "label": "toronto 2027",
       "threshold": 700.0,
       "currency": "EUR",
-      "elapsed_s": 3.6,
+      "elapsed_s": 0.7,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
@@ -17,29 +17,53 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 16.2,
-      "quotes_found": 0,
-      "errors": [],
-      "status": "aucun prix"
+      "elapsed_s": 40.9,
+      "quotes_found": 12,
+      "errors": [
+        "Google Flights injoignable pour BRU→NRT 2027-07-30: Extra data: line 1 column 235 (char 234)"
+      ],
+      "combinations": 2,
+      "status": "ok",
+      "best_price": 1226.0,
+      "best_route": "CDG→HND",
+      "best_depart": "2027-07-29",
+      "best_return": "2027-08-20",
+      "provider": "google_flights",
+      "airlines": [
+        "Scandinavian Airlines"
+      ],
+      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMjkoAmoFEgNDREdyBRIDSE5EGhwSCjIwMjctMDgtMjAoAmoFEgNITkRyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
+      "reason": "au-dessus du seuil",
+      "alerted": false,
+      "stats": {
+        "count": 272,
+        "min": 1041.0,
+        "max": 2091.0,
+        "median": 1116.0,
+        "avg": 1165.72,
+        "last": 1226.0
+      }
     },
     {
       "id": "madagascar",
       "label": "MADAGASCAR",
       "threshold": 1200.0,
       "currency": "EUR",
-      "elapsed_s": 9.1,
+      "elapsed_s": 14.5,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
     }
   ],
   "alerts_sent": 0,
-  "errors": [],
+  "errors": [
+    "Google Flights injoignable pour BRU→NRT 2027-07-30: Extra data: line 1 column 235 (char 234)"
+  ],
   "providers": {
     "google_flights": {
       "attempts": 69,
-      "failures": 0,
-      "sample": ""
+      "failures": 1,
+      "sample": "Google Flights injoignable pour BRU→NRT 2027-07-30: Extra data: line 1 column 235 (char 234)"
     }
   },
   "provider_alerts": []
