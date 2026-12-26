@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-26T20:46:09Z",
+  "ran_at": "2026-12-26T21:16:11Z",
   "source": "api",
   "watches": [
     {
@@ -7,7 +7,7 @@
       "label": "toronto 2027",
       "threshold": 700.0,
       "currency": "EUR",
-      "elapsed_s": 0.9,
+      "elapsed_s": 3.2,
       "quotes_found": 0,
       "errors": [],
       "status": "aucun prix"
@@ -17,61 +17,29 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 47.5,
-      "quotes_found": 17,
-      "errors": [
-        "Google Flights injoignable pour AMS→HND 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-        "Google Flights injoignable pour AMS→ITM 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-        "Google Flights injoignable pour FRA→HND 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-        "Google Flights injoignable pour FRA→ITM 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
-      ],
-      "combinations": 3,
-      "status": "ok",
-      "best_price": 1202.0,
-      "best_route": "FRA→KIX",
-      "best_depart": "2027-07-29",
-      "best_return": "2027-08-20",
-      "provider": "google_flights",
-      "airlines": [
-        "Cathay Pacific"
-      ],
-      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMjkoAmoFEgNGUkFyBRIDS0lYGhwSCjIwMjctMDgtMjAoAmoFEgNLSVhyBRIDRlJBQgEBSAGYAQE=&hl=fr&curr=EUR",
-      "reason": "au-dessus du seuil",
-      "alerted": false,
-      "stats": {
-        "count": 281,
-        "min": 1041.0,
-        "max": 2091.0,
-        "median": 1117.0,
-        "avg": 1168.51,
-        "last": 1202.0
-      }
+      "elapsed_s": 15.1,
+      "quotes_found": 0,
+      "errors": [],
+      "status": "aucun prix"
     },
     {
       "id": "madagascar",
       "label": "MADAGASCAR",
       "threshold": 1200.0,
       "currency": "EUR",
-      "elapsed_s": 12.0,
+      "elapsed_s": 8.9,
       "quotes_found": 0,
-      "errors": [
-        "Google Flights injoignable pour BRU→TNR 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
-      ],
+      "errors": [],
       "status": "aucun prix"
     }
   ],
   "alerts_sent": 0,
-  "errors": [
-    "Google Flights injoignable pour AMS→HND 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-    "Google Flights injoignable pour AMS→ITM 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-    "Google Flights injoignable pour FRA→HND 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
-    "Google Flights injoignable pour BRU→TNR 2027-07-28: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
-  ],
+  "errors": [],
   "providers": {
     "google_flights": {
       "attempts": 69,
-      "failures": 5,
-      "sample": "Google Flights injoignable pour AMS→HND 2027-07-29: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+      "failures": 0,
+      "sample": ""
     }
   },
   "provider_alerts": []
