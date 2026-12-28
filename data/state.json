@@ -1,8 +1,8 @@
 {
   "_providers": {
     "google_flights": {
-      "alerted": true,
-      "consecutive_failures": 5
+      "alerted": false,
+      "consecutive_failures": 0
     },
     "ryanair": {
       "alerted": false,
@@ -65,8 +65,8 @@
   },
   "madagascar": {
     "best_ever": 1380.0,
-    "last_checked_at": "2026-12-27T20:18:46Z",
-    "last_price": 1487.0
+    "last_checked_at": "2026-12-28T16:18:23Z",
+    "last_price": 1380.0
   },
   "norvege-2026": {
     "best_ever": 159.0,
@@ -97,12 +97,12 @@
     "last_alert_at": "2026-12-27T10:16:17Z",
     "last_alert_price": 443.0,
     "last_alert_reason": "nouveau_plus_bas",
-    "last_checked_at": "2026-12-27T10:16:14Z",
-    "last_price": 443.0
+    "last_checked_at": "2026-12-28T16:16:18Z",
+    "last_price": 710.0
   },
   "vacances-sterp-2027": {
     "best_ever": 1037.0,
-    "last_checked_at": "2026-12-28T13:17:32Z",
-    "last_price": 1253.0
+    "last_checked_at": "2026-12-28T16:17:59Z",
+    "last_price": 1159.0
   }
 }
