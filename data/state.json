@@ -65,8 +65,8 @@
   },
   "madagascar": {
     "best_ever": 1366.0,
-    "last_checked_at": "2026-12-28T19:18:35Z",
-    "last_price": 1366.0
+    "last_checked_at": "2026-12-28T20:48:31Z",
+    "last_price": 1566.0
   },
   "norvege-2026": {
     "best_ever": 159.0,
@@ -94,15 +94,15 @@
   },
   "toronto-2027": {
     "best_ever": 442.0,
-    "last_alert_at": "2026-12-27T10:16:17Z",
-    "last_alert_price": 443.0,
-    "last_alert_reason": "nouveau_plus_bas",
-    "last_checked_at": "2026-12-28T16:16:18Z",
-    "last_price": 710.0
+    "last_alert_at": "2026-12-28T20:46:04Z",
+    "last_alert_price": 547.0,
+    "last_alert_reason": "seuil_rappel",
+    "last_checked_at": "2026-12-28T20:45:55Z",
+    "last_price": 547.0
   },
   "vacances-sterp-2027": {
     "best_ever": 1037.0,
-    "last_checked_at": "2026-12-28T20:17:30Z",
-    "last_price": 1363.0
+    "last_checked_at": "2026-12-28T20:47:29Z",
+    "last_price": 1124.0
   }
 }
