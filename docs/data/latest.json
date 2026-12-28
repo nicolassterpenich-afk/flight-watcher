@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-28T21:15:54Z",
+  "ran_at": "2026-12-28T21:45:50Z",
   "source": "api",
   "watches": [
     {
@@ -7,11 +7,11 @@
       "label": "toronto 2027",
       "threshold": 700.0,
       "currency": "EUR",
-      "elapsed_s": 9.6,
+      "elapsed_s": 9.1,
       "quotes_found": 0,
       "errors": [
         "Google Flights injoignable pour ORY→YUL 2027-10-05: The page's flight data has an unknown layout: list of 2 (list, list).",
-        "Google Flights injoignable pour BRU→YUL 2027-10-05: The page's flight data has an unknown layout: list of 2 (list, list).",
+        "Google Flights injoignable pour BRU→YUL 2027-10-05: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
         "Google Flights injoignable pour CDG→YUL 2027-10-05: The page's flight data has an unknown layout: list of 2 (list, list)."
       ],
       "status": "aucun prix"
@@ -21,50 +21,92 @@
       "label": "Vacances Sterp 2027",
       "threshold": 900.0,
       "currency": "EUR",
-      "elapsed_s": 141.7,
-      "quotes_found": 0,
+      "elapsed_s": 133.7,
+      "quotes_found": 42,
       "errors": [
+        "Google Flights injoignable pour BRU→NRT 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
         "Google Flights injoignable pour BRU→NRT 2027-07-29: The page's flight data has an unknown layout: list of 2 (list, list).",
         "Google Flights injoignable pour BRU→NRT 2027-07-28: The page's flight data has an unknown layout: list of 2 (list, list).",
-        "Google Flights injoignable pour BRU→NRT 2027-07-30: The page's flight data has an unknown layout: list of 2 (list, list).",
         "Google Flights injoignable pour BRU→HND 2027-07-29: The page's flight data has an unknown layout: list of 2 (list, list).",
         "Google Flights injoignable pour BRU→HND 2027-07-28: The page's flight data has an unknown layout: list of 2 (list, list)."
       ],
-      "status": "aucun prix"
+      "combinations": 6,
+      "status": "ok",
+      "best_price": 1174.0,
+      "best_route": "FRA→KIX",
+      "best_depart": "2027-07-29",
+      "best_return": "2027-08-20",
+      "provider": "google_flights",
+      "airlines": [
+        "Condor",
+        "Etihad"
+      ],
+      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDctMjkoAmoFEgNGUkFyBRIDS0lYGhwSCjIwMjctMDgtMjAoAmoFEgNLSVhyBRIDRlJBQgEBSAGYAQE=&hl=fr&curr=EUR",
+      "reason": "au-dessus du seuil",
+      "alerted": false,
+      "stats": {
+        "count": 305,
+        "min": 1041.0,
+        "max": 2131.0,
+        "median": 1146.0,
+        "avg": 1177.8,
+        "last": 1174.0
+      }
     },
     {
       "id": "madagascar",
       "label": "MADAGASCAR",
       "threshold": 1200.0,
       "currency": "EUR",
-      "elapsed_s": 52.3,
-      "quotes_found": 0,
+      "elapsed_s": 54.5,
+      "quotes_found": 8,
       "errors": [
-        "Google Flights injoignable pour BRU→TNR 2027-07-28: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.",
-        "Google Flights injoignable pour BRU→TNR 2027-07-30: The page's flight data has an unknown layout: list of 2 (list, list).",
-        "Google Flights injoignable pour BRU→TNR 2027-07-29: The page's flight data has an unknown layout: list of 2 (list, list).",
-        "Google Flights injoignable pour CDG→TNR 2027-07-29: The page's flight data has an unknown layout: list of 2 (list, list).",
-        "Google Flights injoignable pour CDG→TNR 2027-07-28: The page's flight data has an unknown layout: list of 2 (list, list)."
+        "Google Flights injoignable pour BRU→TNR 2027-07-30: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.",
+        "Google Flights injoignable pour BRU→TNR 2027-07-28: The page's flight data has an unknown layout: list of 2 (list, list).",
+        "Google Flights injoignable pour CDG→TNR 2027-07-28: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.",
+        "Google Flights injoignable pour CDG→TNR 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
+        "Google Flights injoignable pour FRA→TNR 2027-07-28: The page's flight data has an unknown layout: list of 2 (list, list)."
       ],
-      "status": "aucun prix"
+      "combinations": 1,
+      "status": "ok",
+      "best_price": 1566.0,
+      "best_route": "CDG→TNR",
+      "best_depart": "2027-07-29",
+      "best_return": "2027-08-20",
+      "provider": "google_flights",
+      "airlines": [
+        "KLM",
+        "Kenya Airways"
+      ],
+      "booking_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDctMjlqBRIDQ0RHcgUSA1ROUhoaEgoyMDI3LTA4LTIwagUSA1ROUnIFEgNDREdCAQFIAZgBAQ==&hl=fr&curr=EUR",
+      "reason": "au-dessus du seuil",
+      "alerted": false,
+      "stats": {
+        "count": 100,
+        "min": 1366.0,
+        "max": 1998.0,
+        "median": 1477.0,
+        "avg": 1522.09,
+        "last": 1566.0
+      }
     }
   ],
   "alerts_sent": 0,
   "errors": [
     "Google Flights injoignable pour ORY→YUL 2027-10-05: The page's flight data has an unknown layout: list of 2 (list, list).",
-    "Google Flights injoignable pour BRU→YUL 2027-10-05: The page's flight data has an unknown layout: list of 2 (list, list).",
+    "Google Flights injoignable pour BRU→YUL 2027-10-05: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
     "Google Flights injoignable pour CDG→YUL 2027-10-05: The page's flight data has an unknown layout: list of 2 (list, list).",
+    "Google Flights injoignable pour BRU→NRT 2027-07-30: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.",
     "Google Flights injoignable pour BRU→NRT 2027-07-29: The page's flight data has an unknown layout: list of 2 (list, list).",
     "Google Flights injoignable pour BRU→NRT 2027-07-28: The page's flight data has an unknown layout: list of 2 (list, list).",
-    "Google Flights injoignable pour BRU→NRT 2027-07-30: The page's flight data has an unknown layout: list of 2 (list, list).",
-    "Google Flights injoignable pour BRU→TNR 2027-07-28: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.",
-    "Google Flights injoignable pour BRU→TNR 2027-07-30: The page's flight data has an unknown layout: list of 2 (list, list).",
-    "Google Flights injoignable pour BRU→TNR 2027-07-29: The page's flight data has an unknown layout: list of 2 (list, list)."
+    "Google Flights injoignable pour BRU→TNR 2027-07-30: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.",
+    "Google Flights injoignable pour BRU→TNR 2027-07-28: The page's flight data has an unknown layout: list of 2 (list, list).",
+    "Google Flights injoignable pour CDG→TNR 2027-07-28: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'."
   ],
   "providers": {
     "google_flights": {
       "attempts": 69,
-      "failures": 69,
+      "failures": 61,
       "sample": "Google Flights injoignable pour ORY→YUL 2027-10-05: The page's flight data has an unknown layout: list of 2 (list, list)."
     }
   },
