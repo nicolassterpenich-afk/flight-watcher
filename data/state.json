@@ -1,8 +1,8 @@
 {
   "_providers": {
     "google_flights": {
-      "alerted": true,
-      "consecutive_failures": 8
+      "alerted": false,
+      "consecutive_failures": 0
     },
     "ryanair": {
       "alerted": false,
@@ -97,12 +97,12 @@
     "last_alert_at": "2026-12-28T22:16:01Z",
     "last_alert_price": 440.0,
     "last_alert_reason": "nouveau_plus_bas",
-    "last_checked_at": "2026-12-29T06:45:56Z",
+    "last_checked_at": "2026-12-29T16:46:01Z",
     "last_price": 710.0
   },
   "vacances-sterp-2027": {
     "best_ever": 1037.0,
-    "last_checked_at": "2026-12-29T12:16:40Z",
-    "last_price": 1197.0
+    "last_checked_at": "2026-12-29T16:47:21Z",
+    "last_price": 1123.0
   }
 }
