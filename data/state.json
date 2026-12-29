@@ -97,15 +97,15 @@
   },
   "toronto-2027": {
     "best_ever": 440.0,
-    "last_alert_at": "2026-12-28T22:16:01Z",
+    "last_alert_at": "2026-12-29T22:45:57Z",
     "last_alert_price": 440.0,
-    "last_alert_reason": "nouveau_plus_bas",
-    "last_checked_at": "2026-12-29T18:16:02Z",
-    "last_price": 710.0
+    "last_alert_reason": "seuil_rappel",
+    "last_checked_at": "2026-12-29T22:45:52Z",
+    "last_price": 440.0
   },
   "vacances-sterp-2027": {
     "best_ever": 1037.0,
-    "last_checked_at": "2026-12-29T22:17:44Z",
-    "last_price": 1303.0
+    "last_checked_at": "2026-12-29T22:46:02Z",
+    "last_price": 1248.0
   }
 }
