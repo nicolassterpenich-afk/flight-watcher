@@ -68,7 +68,7 @@
     "last_alert_at": "2026-12-30T10:47:18Z",
     "last_alert_price": 1248.0,
     "last_alert_reason": "chute",
-    "last_checked_at": "2026-12-30T18:59:53Z",
+    "last_checked_at": "2026-12-30T19:48:24Z",
     "last_price": 1248.0
   },
   "norvege-2026": {
@@ -105,7 +105,7 @@
   },
   "vacances-sterp-2027": {
     "best_ever": 1037.0,
-    "last_checked_at": "2026-12-30T18:59:38Z",
-    "last_price": 1045.0
+    "last_checked_at": "2026-12-30T19:47:12Z",
+    "last_price": 1124.0
   }
 }
