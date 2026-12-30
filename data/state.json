@@ -1,8 +1,8 @@
 {
   "_providers": {
     "google_flights": {
-      "alerted": true,
-      "consecutive_failures": 7
+      "alerted": false,
+      "consecutive_failures": 0
     },
     "ryanair": {
       "alerted": false,
@@ -105,7 +105,7 @@
   },
   "vacances-sterp-2027": {
     "best_ever": 1037.0,
-    "last_checked_at": "2026-12-30T06:17:20Z",
-    "last_price": 1124.0
+    "last_checked_at": "2026-12-30T10:18:02Z",
+    "last_price": 1201.0
   }
 }
