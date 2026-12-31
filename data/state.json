@@ -100,12 +100,12 @@
     "last_alert_at": "2026-12-30T10:46:02Z",
     "last_alert_price": 440.0,
     "last_alert_reason": "seuil_rappel",
-    "last_checked_at": "2026-12-31T04:46:01Z",
+    "last_checked_at": "2026-12-31T12:46:19Z",
     "last_price": 710.0
   },
   "vacances-sterp-2027": {
     "best_ever": 1037.0,
-    "last_checked_at": "2026-12-31T12:18:29Z",
-    "last_price": 1172.0
+    "last_checked_at": "2026-12-31T12:46:45Z",
+    "last_price": 1271.0
   }
 }
