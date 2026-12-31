@@ -1,8 +1,8 @@
 {
   "_providers": {
     "google_flights": {
-      "alerted": true,
-      "consecutive_failures": 4
+      "alerted": false,
+      "consecutive_failures": 0
     },
     "ryanair": {
       "alerted": false,
@@ -97,15 +97,15 @@
   },
   "toronto-2027": {
     "best_ever": 440.0,
-    "last_alert_at": "2026-12-30T10:46:02Z",
-    "last_alert_price": 440.0,
+    "last_alert_at": "2026-12-31T15:16:21Z",
+    "last_alert_price": 547.0,
     "last_alert_reason": "seuil_rappel",
-    "last_checked_at": "2026-12-31T12:46:19Z",
-    "last_price": 710.0
+    "last_checked_at": "2026-12-31T15:16:13Z",
+    "last_price": 547.0
   },
   "vacances-sterp-2027": {
     "best_ever": 1037.0,
-    "last_checked_at": "2026-12-31T12:46:45Z",
-    "last_price": 1271.0
+    "last_checked_at": "2026-12-31T15:16:35Z",
+    "last_price": 1183.0
   }
 }
