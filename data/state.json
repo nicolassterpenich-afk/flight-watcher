@@ -2,7 +2,7 @@
   "_providers": {
     "google_flights": {
       "alerted": false,
-      "consecutive_failures": 1
+      "consecutive_failures": 0
     },
     "ryanair": {
       "alerted": false,
@@ -68,7 +68,7 @@
     "last_alert_at": "2026-12-30T10:47:18Z",
     "last_alert_price": 1248.0,
     "last_alert_reason": "chute",
-    "last_checked_at": "2026-12-31T18:48:46Z",
+    "last_checked_at": "2026-12-31T19:48:34Z",
     "last_price": 1472.0
   },
   "norvege-2026": {
@@ -97,15 +97,15 @@
   },
   "toronto-2027": {
     "best_ever": 440.0,
-    "last_alert_at": "2026-12-31T15:16:21Z",
-    "last_alert_price": 547.0,
-    "last_alert_reason": "seuil_rappel",
-    "last_checked_at": "2026-12-31T15:34:54Z",
-    "last_price": 547.0
+    "last_alert_at": "2026-12-31T19:46:26Z",
+    "last_alert_price": 440.0,
+    "last_alert_reason": "nouveau_plus_bas",
+    "last_checked_at": "2026-12-31T19:46:25Z",
+    "last_price": 440.0
   },
   "vacances-sterp-2027": {
     "best_ever": 1037.0,
-    "last_checked_at": "2026-12-31T18:48:27Z",
-    "last_price": 1202.0
+    "last_checked_at": "2026-12-31T19:47:57Z",
+    "last_price": 1046.0
   }
 }
