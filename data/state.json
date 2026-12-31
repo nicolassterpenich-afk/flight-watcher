@@ -2,7 +2,7 @@
   "_providers": {
     "google_flights": {
       "alerted": false,
-      "consecutive_failures": 2
+      "consecutive_failures": 0
     },
     "ryanair": {
       "alerted": false,
@@ -100,12 +100,12 @@
     "last_alert_at": "2026-12-30T10:46:02Z",
     "last_alert_price": 440.0,
     "last_alert_reason": "seuil_rappel",
-    "last_checked_at": "2026-12-30T22:15:53Z",
-    "last_price": 547.0
+    "last_checked_at": "2026-12-31T04:46:01Z",
+    "last_price": 710.0
   },
   "vacances-sterp-2027": {
     "best_ever": 1037.0,
-    "last_checked_at": "2026-12-31T03:17:23Z",
-    "last_price": 1366.0
+    "last_checked_at": "2026-12-31T04:47:35Z",
+    "last_price": 1129.0
   }
 }
