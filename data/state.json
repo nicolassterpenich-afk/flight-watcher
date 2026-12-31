@@ -68,8 +68,8 @@
     "last_alert_at": "2026-12-30T10:47:18Z",
     "last_alert_price": 1248.0,
     "last_alert_reason": "chute",
-    "last_checked_at": "2026-12-31T02:48:26Z",
-    "last_price": 1248.0
+    "last_checked_at": "2026-12-31T15:37:06Z",
+    "last_price": 1488.0
   },
   "norvege-2026": {
     "best_ever": 159.0,
@@ -100,12 +100,12 @@
     "last_alert_at": "2026-12-31T15:16:21Z",
     "last_alert_price": 547.0,
     "last_alert_reason": "seuil_rappel",
-    "last_checked_at": "2026-12-31T15:16:13Z",
+    "last_checked_at": "2026-12-31T15:34:54Z",
     "last_price": 547.0
   },
   "vacances-sterp-2027": {
     "best_ever": 1037.0,
-    "last_checked_at": "2026-12-31T15:16:35Z",
-    "last_price": 1183.0
+    "last_checked_at": "2026-12-31T15:36:08Z",
+    "last_price": 1127.0
   }
 }
