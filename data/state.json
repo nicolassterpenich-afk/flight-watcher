@@ -1,8 +1,8 @@
 {
   "_providers": {
     "google_flights": {
-      "alerted": true,
-      "consecutive_failures": 5
+      "alerted": false,
+      "consecutive_failures": 0
     },
     "ryanair": {
       "alerted": false,
@@ -68,8 +68,8 @@
     "last_alert_at": "2027-01-01T06:18:58Z",
     "last_alert_price": 1249.0,
     "last_alert_reason": "chute",
-    "last_checked_at": "2027-01-01T08:47:41Z",
-    "last_price": 1249.0
+    "last_checked_at": "2027-01-01T22:48:24Z",
+    "last_price": 1472.0
   },
   "norvege-2026": {
     "best_ever": 159.0,
@@ -105,7 +105,7 @@
   },
   "vacances-sterp-2027": {
     "best_ever": 1037.0,
-    "last_checked_at": "2027-01-01T19:47:12Z",
-    "last_price": 1125.0
+    "last_checked_at": "2027-01-01T22:48:03Z",
+    "last_price": 1141.0
   }
 }
