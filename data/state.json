@@ -68,7 +68,7 @@
     "last_alert_at": "2027-01-01T06:18:58Z",
     "last_alert_price": 1249.0,
     "last_alert_reason": "chute",
-    "last_checked_at": "2027-01-01T23:18:28Z",
+    "last_checked_at": "2027-01-02T04:59:38Z",
     "last_price": 1249.0
   },
   "norvege-2026": {
@@ -97,15 +97,15 @@
   },
   "toronto-2027": {
     "best_ever": 440.0,
-    "last_alert_at": "2027-01-01T08:45:56Z",
-    "last_alert_price": 440.0,
+    "last_alert_at": "2027-01-02T04:58:45Z",
+    "last_alert_price": 441.0,
     "last_alert_reason": "seuil_rappel",
-    "last_checked_at": "2027-01-01T19:45:52Z",
-    "last_price": 547.0
+    "last_checked_at": "2027-01-02T04:58:38Z",
+    "last_price": 441.0
   },
   "vacances-sterp-2027": {
     "best_ever": 1037.0,
-    "last_checked_at": "2027-01-02T04:47:44Z",
-    "last_price": 1093.0
+    "last_checked_at": "2027-01-02T04:59:33Z",
+    "last_price": 1049.0
   }
 }
